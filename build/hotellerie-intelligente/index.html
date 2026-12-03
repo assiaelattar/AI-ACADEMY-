@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>L’hôtellerie, augmentée par l’intelligence</title>
+    <meta name="description" content="Une vision de l’hôtellerie intelligente au service de la rentabilité, de la maîtrise opérationnelle et d’une expérience client d’exception.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://ai.makerlab.academy/build/hotellerie-intelligente/"><meta property="og:url" content="https://ai.makerlab.academy/build/hotellerie-intelligente/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="L’hôtellerie, augmentée par l’intelligence">
+    <meta property="og:description" content="Une vision de l’hôtellerie intelligente au service de la rentabilité, de la maîtrise opérationnelle et d’une expérience client d’exception.">
+    <meta name="theme-color" content="#0B1222">
+    <link rel="icon" href="/build/hotellerie-intelligente/favicon.svg" type="image/svg+xml">
+    <script>
+      (function () {
+        var d = document.documentElement;
+        d.classList.add('js');
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('motion');
+      })();
+    </script>
+    <script type="module" crossorigin src="/build/hotellerie-intelligente/assets/index-CRoc16vY.js"></script>
+    <link rel="stylesheet" crossorigin href="/build/hotellerie-intelligente/assets/style-6r-gjkFG.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <!-- Ouverture : visible seulement quand JS et mouvement sont actifs ; disparaît d'elle-même en cas d'erreur. -->
+    <div class="loader" data-loader aria-hidden="true">
+      <div class="loader__top"><span>Proposition</span><span>Fourteen Hotels</span></div>
+      <div class="loader__mark"><span class="loader__orb"></span><p class="loader__line" data-loader-line>Préparation des scènes</p></div>
+      <div class="loader__bottom"><span class="loader__bar"><s data-loader-bar></s></span><b data-loader-count>000</b></div>
+    </div>
+    <div class="cursor" aria-hidden="true"><div class="cursor__ring"><span class="cursor__label" data-cursor-label></span></div><div class="cursor__dot"></div></div>
+    <canvas class="aura" aria-hidden="true" data-aura></canvas>
+    <canvas class="field" aria-hidden="true" data-field></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="hud" aria-hidden="true"><b data-hud-num>01</b><span>/ 15</span><em data-hud-title>Ouverture</em><i><s data-hud-bar></s></i></div>
+
+    <!-- ============================ BARRE ============================ -->
+    <header class="topbar" data-topbar>
+      <a class="lockup" href="#top" aria-label="Retour au début">
+        <img class="client-logo" src="https://fourteenhotels.com/wp-content/uploads/2024/12/fourteen_logo_hotels_white.svg" alt="Fourteen Hotels" referrerpolicy="no-referrer" decoding="async" onerror="this.outerHTML='<span class=&quot;client-logo-text&quot;>Fourteen Hotels</span>'">
+        <span class="lockup__x" aria-hidden="true">×</span>
+        <span class="brand"><span class="brand__name">Hospitality <b>AI</b></span></span>
+      </a>
+      <nav class="topbar__nav" aria-label="Chapitres">
+        <a href="#vision">Vision</a>
+        <a href="#performance">Performance</a>
+        <a href="#experience">Expérience</a>
+        <a href="#rencontre">Rencontre</a>
+      </nav>
+      <a class="btn btn--gold btn--sm js-cta" data-magnetic href="mailto:collab@makerlab.academy?subject=Premi%C3%A8re%20rencontre%20%E2%80%94%20%C3%A9change%20sur%20vos%20%C3%A9tablissements"  data-cta-mode="email">Échangeons</a>
+      <div class="topbar__progress" aria-hidden="true"><span data-progress></span></div>
+    </header>
+
+    <nav class="rail" aria-label="Progression" data-rail>
+      <ol>
+        <li><a href="#top" data-rail-link="top"><span>Ouverture</span></a></li>
+        <li><a href="#questions" data-rail-link="questions"><span>Vos questions</span></a></li>
+        <li><a href="#vision" data-rail-link="vision"><span>Du silo au système</span></a></li>
+        <li><a href="#ecosysteme" data-rail-link="ecosysteme"><span>360° · fournisseur → client</span></a></li>
+        <li><a href="#performance" data-rail-link="performance"><span>Rentabilité</span></a></li>
+        <li><a href="#controle" data-rail-link="controle"><span>Contrôle des pertes</span></a></li>
+        <li><a href="#gains" data-rail-link="gains"><span>Qui gagne, qui perd</span></a></li>
+        <li><a href="#operations" data-rail-link="operations"><span>Opérations</span></a></li>
+        <li><a href="#experience" data-rail-link="experience"><span>Expérience</span></a></li>
+        <li><a href="#visite" data-rail-link="visite"><span>Visite</span></a></li>
+        <li><a href="#concierge" data-rail-link="concierge"><span>Concierge</span></a></li>
+        <li><a href="#parcours" data-rail-link="parcours"><span>Parcours client</span></a></li>
+        <li><a href="#direction" data-rail-link="direction"><span>Un seul système</span></a></li>
+        <li><a href="#demarche" data-rail-link="demarche"><span>Démarche</span></a></li>
+        <li><a href="#rencontre" data-rail-link="rencontre"><span>Rencontre</span></a></li>
+      </ol>
+    </nav>
+
+    <main id="contenu" tabindex="-1">
+
+      <!-- ============================ 01 — OUVERTURE ============================ -->
+      <section class="scene hero" id="top" data-scene="hero" aria-labelledby="hero-title">
+        <div class="scene__pin hero__pin">
+          <div class="hero__copy">
+            <p class="kicker"><span class="kicker__dot"></span>Proposition · Fourteen Hotels · Casablanca</p>
+            <h1 class="hero__title" id="hero-title" data-split>L’hôtellerie, <em>augmentée</em> par l’intelligence.</h1>
+            <p class="hero__lead" data-fade>Des établissements qui ne se contentent plus d’enregistrer leur activité&nbsp;: ils vous aident à la comprendre, à la maîtriser, et à offrir une expérience d’exception.</p>
+            <div class="hero__actions" data-fade>
+              <a class="btn btn--gold js-cta" data-magnetic href="mailto:collab@makerlab.academy?subject=Premi%C3%A8re%20rencontre%20%E2%80%94%20%C3%A9change%20sur%20vos%20%C3%A9tablissements"  data-cta-mode="email">Échangeons sur vos établissements</a>
+              <a class="btn btn--line" href="#questions">Découvrir la vision</a>
+            </div>
+          </div>
+
+          <div class="hero__visual" data-hero-visual data-cursor="Analyse">
+            <div class="iso" data-iso role="img" aria-label="Schéma : vos trois établissements reliés à une couche d’intelligence commune, qui rapproche réservations, demandes clients et signaux de direction.">
+              <!-- généré par src/scenes/hero.ts -->
+            </div>
+            <ul class="hero__names sr-only"><li>The Fourteen Hotel</li><li>Hôtel du Golf</li><li>The Fourteen Boutique</li></ul>
+            <div class="float-card float-card--1" data-float><span class="tag tag--blue">Réservation</span><b>Suite · arrivée 15:00</b><small>Préférence : étage calme</small></div>
+            <div class="float-card float-card--2" data-float><span class="tag tag--gold">Demande client</span><b>Transfert aéroport · 7 h</b><small>Routée vers la réception</small></div>
+            <div class="float-card float-card--3" data-float><span class="tag tag--amber">Signal direction</span><b>Remise à justifier</b><small>Restaurant · 150 DH</small></div>
+            <p class="hero__scan" data-hero-scan aria-hidden="true"></p>
+          </div>
+
+          <p class="scroll-cue" aria-hidden="true"><span></span>Faites défiler — la présentation se déroule d’elle-même</p>
+        </div>
+      </section>
+
+      <!-- ============================ 02 — VOS QUESTIONS ============================ -->
+      <section class="scene questions" id="questions" data-scene="questions" aria-labelledby="questions-title">
+        <div class="scene__pin">
+          <div class="scene__head">
+            <p class="chapter"><span>02</span>Vos questions</p>
+            <h2 class="h2" id="questions-title">Vos questions méritent mieux que des réponses dispersées.</h2>
+          </div>
+
+          <div class="qdeck" data-qdeck>
+            <ol class="qdeck__counter" aria-hidden="true"><li>01</li><li>02</li><li>03</li><li>04</li></ol>
+            <article class="q" data-q-step>
+              <h3 class="q__text">Combien gagne <em>réellement</em> chacun de vos établissements&#8239;?</h3>
+              <div class="q__visual window window--sm" aria-hidden="true">
+                <div class="window__bar"><i></i><i></i><i></i><span>Résultat par établissement</span></div>
+                <div class="qtable">
+                  <div class="qtable__row qtable__row--head"><span></span><span>Unité A</span><span>Unité B</span><span>Unité C</span></div>
+                  <div class="qtable__row"><span>Chiffre d’affaires</span><span>✓</span><span>✓</span><span>✓</span></div>
+                  <div class="qtable__row"><span>Charges propres</span><span>✓</span><span>✓</span><span>✓</span></div>
+                  <div class="qtable__row"><span>Charges communes</span><span class="unk">?</span><span class="unk">?</span><span class="unk">?</span></div>
+                  <div class="qtable__row qtable__row--total"><span>Résultat réel</span><span class="unk">?</span><span class="unk">?</span><span class="unk">?</span></div>
+                </div>
+              </div>
+            </article>
+            <article class="q" data-q-step>
+              <h3 class="q__text">Comment répartir <em>équitablement</em> le coût d’une équipe qui travaille pour deux hôtels&#8239;?</h3>
+              <div class="q__visual window window--sm" aria-hidden="true">
+                <div class="window__bar"><i></i><i></i><i></i><span>Feuille de temps · équipe partagée</span></div>
+                <div class="heat" data-heat></div>
+                <p class="legend"><span class="sw sw--a"></span>Unité A <span class="sw sw--b"></span>Unité B <span class="sw sw--u"></span>Non affecté</p>
+              </div>
+            </article>
+            <article class="q" data-q-step>
+              <h3 class="q__text">Comment savoir que l’argent d’une table servie est <em>vraiment arrivé en caisse</em>&#8239;?</h3>
+              <div class="q__visual receipt-pair" aria-hidden="true">
+                <div class="receipt"><p class="receipt__h">Ticket · table 7</p><p><span>Dîner · 4 couverts</span><span>640,00</span></p><p><span>Payé espèces 21:48</span><span>640,00</span></p><p class="receipt__t"><span>Annulé 22:31</span><span>−610,00</span></p></div>
+                <div class="receipt receipt--pos"><p class="receipt__h">Cuisine · bons envoyés</p><p><span>4 plats servis</span><span>✓</span></p><p class="receipt__flag">Servi, payé… puis annulé&#8239;?</p></div>
+              </div>
+            </article>
+            <article class="q" data-q-step>
+              <h3 class="q__text">Comment garantir une qualité de service <em>constante</em>, même lorsque vous n’êtes pas sur place&#8239;?</h3>
+              <div class="q__visual phone" aria-hidden="true">
+                <div class="phone__screen">
+                  <p class="phone__time">22:41</p>
+                  <p class="bubble bubble--guest">Bonsoir, serait-il possible d’avoir une chambre plus calme pour demain&#8239;?</p>
+                  <p class="phone__status"><span class="pulse-dot"></span>Non attribuée · depuis 38 min</p>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p class="qdeck__conclusion" data-q-conclusion>Ces questions concernent la manière dont toute l’organisation fonctionne. <strong>Pas seulement le choix d’un logiciel.</strong></p>
+        </div>
+      </section>
+
+      <div class="marquee" data-marquee aria-hidden="true">
+        <div class="marquee__track"><span>Rentabilité</span><i></i><span class="o">Contrôle</span><i></i><span>Opérations</span><i></i><span class="o">Expérience</span><i></i><span>Direction</span><i></i></div>
+      </div>
+
+      <!-- ============================ 03 — DU SILO AU SYSTÈME ============================ -->
+      <section class="scene eco" id="vision" data-scene="eco" aria-labelledby="eco-title">
+        <div class="scene__pin eco__pin">
+          <div class="eco__side">
+            <p class="chapter"><span>03</span>Le constat</p>
+            <h2 class="h2" id="eco-title">Informatisé ne veut pas toujours dire <em>intelligent</em>.</h2>
+            <ol class="steps" data-eco-steps>
+              <li data-eco-step><b>Aujourd’hui</b>Des outils compétents, mais isolés. La même information est saisie deux fois&nbsp;; la direction reconstitue elle-même la réalité.</li>
+              <li data-eco-step><b>Relier</b>API, exports planifiés ou procédures validées&nbsp;: chaque liaison se vérifie, aucune n’est présumée possible d’avance.</li>
+              <li data-eco-step><b>Raisonner</b>Un noyau commun&nbsp;: données, règles métiers, intelligence. Vos logiciels restent en place.</li>
+              <li data-eco-step><b>Signaler</b>Un écart apparaît. Le système ne tranche pas&nbsp;: il signale ce qui mérite l’attention d’une personne.</li>
+            </ol>
+          </div>
+          <div class="eco__stage" data-eco aria-hidden="true">
+            <svg class="eco__lines" viewBox="0 0 1000 680" preserveAspectRatio="none" data-eco-lines></svg>
+            <div class="eco__core" data-eco-core><span class="eco__core-ring"></span><span class="eco__core-ring eco__core-ring--2"></span><div><small>Noyau commun</small><b>Données</b><b>Règles métiers</b><b>Intelligence</b></div></div>
+            <div class="eco__question" data-eco-question><p>« Quel est le résultat réel de l’unité B ce mois-ci&#8239;? »</p><span>→ à reconstituer à la main, export après export</span></div>
+            <div class="eco__alert" data-eco-alert><span class="tag tag--amber">Écart à vérifier</span><b>Table servie, puis annulée</b><small>Caisse × cuisine × stock</small></div>
+            <!-- tuiles générées par src/scenes/eco.ts -->
+          </div>
+        </div>
+        <p class="thesis">Les applications restent la base. L’intelligence vient les relier, les assister et rendre l’ensemble plus utile. <span>Une procédure, une donnée ou un droit d’accès défaillant se corrige d’abord — l’IA n’est pas la seule réponse.</span></p>
+      </section>
+
+      <!-- ============================ 04 — 360° : DU FOURNISSEUR AU CLIENT ============================ -->
+      <section class="scene chain" id="ecosysteme" data-scene="chain" aria-labelledby="chain-title">
+        <div class="scene__pin chain__pin">
+          <div class="scene__head scene__head--row">
+            <div>
+              <p class="chapter"><span>04</span>360° · du fournisseur au client</p>
+              <h2 class="h2" id="chain-title">Chaque coin de votre activité, <em>un seul regard</em>.</h2>
+            </div>
+            <p class="lead">Achats, cuisine, café, chambres, réception&nbsp;: l’intelligence suit la marchandise et l’argent à chaque étape, du bon de commande fournisseur jusqu’à l’avis du client. Là où chaque logiciel ne voit que son service, le système voit toute la chaîne.</p>
+          </div>
+          <div class="chain__view" data-chain>
+            <div class="chain__rail" aria-hidden="true"><i data-chain-progress></i></div>
+            <ol class="chain__track" data-chain-track>
+              <li class="station" data-station>
+                <span class="station__n">01</span>
+                <h3 class="station__t">Fournisseurs</h3>
+                <ul class="station__w"><li>Prix comparés au contrat, facture après facture</li><li>Délais, ruptures, qualité</li><li>Commande ≠ facture</li></ul>
+                <p class="station__sig"><b>Signal</b>Boissons&nbsp;: +9&nbsp;% sur 14 références, non répercutés</p>
+              </li>
+              <li class="station" data-station>
+                <span class="station__n">02</span>
+                <h3 class="station__t">Réception marchandise</h3>
+                <ul class="station__w"><li>Pesée et comptage à la livraison</li><li>Livré ≠ commandé ≠ facturé</li><li>Chaîne du froid</li></ul>
+                <p class="station__sig"><b>Signal</b>Poissonnerie&nbsp;: livré 36&nbsp;kg, facturé 40&nbsp;kg</p>
+              </li>
+              <li class="station" data-station>
+                <span class="station__n">03</span>
+                <h3 class="station__t">Stock &amp; économat</h3>
+                <ul class="station__w"><li>Consommation théorique vs réelle</li><li>Sorties de stock sans vente</li><li>Dates de péremption</li></ul>
+                <p class="station__sig"><b>Signal</b>Saumon&nbsp;: 12&nbsp;% de plus consommé que vendu</p>
+              </li>
+              <li class="station" data-station>
+                <span class="station__n">04</span>
+                <h3 class="station__t">Cuisine</h3>
+                <ul class="station__w"><li>Coût matière réel de chaque plat</li><li>Gaspillage et pertes</li><li>Fiches techniques respectées</li></ul>
+                <p class="station__sig"><b>Signal</b>Tajine&nbsp;: coût matière passé de 31&nbsp;% à 38&nbsp;%</p>
+              </li>
+              <li class="station" data-station>
+                <span class="station__n">05</span>
+                <h3 class="station__t">Restaurant, bar &amp; café</h3>
+                <ul class="station__w"><li>Annulations, remises, offerts</li><li>Espèces encaissées vs ventes</li><li>Plats servis non facturés</li></ul>
+                <p class="station__sig"><b>Signal</b>Table 7&nbsp;: 610&nbsp;DH annulés après encaissement</p>
+              </li>
+              <li class="station" data-station>
+                <span class="station__n">06</span>
+                <h3 class="station__t">Chambres &amp; étages</h3>
+                <ul class="station__w"><li>Occupation vs facturation</li><li>Minibar, linge, ménage</li><li>Pannes et maintenance</li></ul>
+                <p class="station__sig"><b>Signal</b>Chambre 312 occupée, non facturée</p>
+              </li>
+              <li class="station" data-station>
+                <span class="station__n">07</span>
+                <h3 class="station__t">Réception &amp; réservations</h3>
+                <ul class="station__w"><li>No-shows et annulations</li><li>Tarifs, surclassements, commissions</li><li>Attente aux arrivées</li></ul>
+                <p class="station__sig"><b>Signal</b>3 no-shows non facturés cette semaine</p>
+              </li>
+              <li class="station" data-station>
+                <span class="station__n">08</span>
+                <h3 class="station__t">Client final</h3>
+                <ul class="station__w"><li>Avis et réclamations</li><li>Demandes à toute heure</li><li>Retours et fidélité</li></ul>
+                <p class="station__sig"><b>Signal</b>3 avis citent l’attente au petit-déjeuner</p>
+              </li>
+            </ol>
+          </div>
+          <p class="chain__foot"><em class="demo-pill">Démo · signaux fictifs</em><span>Un seul système relie les huit étapes. Chaque signal arrive avec ses preuves, et une personne décide.</span></p>
+        </div>
+      </section>
+
+      <!-- ============================ 05 — RENTABILITÉ ============================ -->
+      <section class="scene profit theme-paper" id="performance" data-scene="profit" aria-labelledby="profit-title">
+        <div class="scene__pin profit__pin">
+          <div class="profit__side">
+            <p class="chapter"><span>05</span>Intelligence financière</p>
+            <h2 class="h2" id="profit-title">Connaître ce que chaque hôtel <em>gagne réellement</em>.</h2>
+            <p class="lead">Certaines charges sont propres à chaque unité, d’autres sont communes. Pour mesurer la performance réelle, chaque coût rejoint l’établissement qui en bénéficie — avec une règle justifiable.</p>
+            <div class="caption-stack" data-profit-captions aria-hidden="true">
+              <p data-profit-caption><b>Clé 50/50</b>Une répartition arbitraire : le point de départ habituel.</p>
+              <p data-profit-caption><b>Toutes les heures à B</b>Le résultat de B baisse, celui de A monte…</p>
+              <p data-profit-caption><b>Toutes les heures à A</b>… et l’inverse. Le total du groupe, lui, ne bouge pas.</p>
+              <p data-profit-caption><b>Clé validée · 60/40</b>Fondée sur 96 h et 64 h relevées : chaque unité devient lisible.</p>
+            </div>
+          </div>
+
+          <div class="window window--light profit__app" data-profit>
+            <div class="window__bar"><i></i><i></i><i></i><span>Rentabilité analytique · simulation mensuelle</span><em class="demo-pill">Démo · données fictives</em></div>
+            <div class="profit__body">
+              <div class="pool">
+                <div class="pool__who"><span class="avatar" aria-hidden="true">SP</span><div><b>Salarié partagé</b><small>20 000 DH · 160 h / mois</small></div></div>
+                <div class="split" aria-hidden="true"><span class="split__a" data-split-a></span><span class="split__b" data-split-b></span></div>
+                <p class="pool__key"><span data-out="hoursA">96 h</span> unité A <b data-out="key">60/40</b> unité B <span data-out="hoursB">64 h</span></p>
+              </div>
+
+              <div class="units">
+                <div class="unit unit--a">
+                  <p class="unit__name">Unité A</p>
+                  <p class="unit__result" data-out="resultA">140 000 DH</p>
+                  <p class="unit__margin">marge <b data-out="marginA">28 %</b></p>
+                  <div class="stack-bar" aria-hidden="true"><span class="seg seg--direct" style="--w:58%"></span><span class="seg seg--common" style="--w:11.6%"></span><span class="seg seg--shared" data-seg="sharedA" style="--w:2.4%"></span><span class="seg seg--result" data-seg="resultA" style="--w:28%"></span></div>
+                </div>
+                <div class="unit unit--b">
+                  <p class="unit__name">Unité B</p>
+                  <p class="unit__result" data-out="resultB">90 000 DH</p>
+                  <p class="unit__margin">marge <b data-out="marginB">25,7 %</b></p>
+                  <div class="stack-bar" aria-hidden="true"><span class="seg seg--direct" style="--w:60%"></span><span class="seg seg--common" style="--w:12%"></span><span class="seg seg--shared" data-seg="sharedB" style="--w:2.3%"></span><span class="seg seg--result" data-seg="resultB" style="--w:25.7%"></span></div>
+                </div>
+              </div>
+              <p class="legend legend--dark"><span class="sw sw--direct"></span>Charges directes <span class="sw sw--common"></span>Autres charges communes <span class="sw sw--shared"></span>Salarié partagé <span class="sw sw--result"></span>Résultat</p>
+
+              <div class="invariant"><span class="lock" aria-hidden="true"></span>Résultat du groupe <b data-out="total">230 000 DH</b><small>constant, quelle que soit la clé</small></div>
+
+              <div class="table-wrap">
+                <table class="pnl">
+                  <caption class="sr-only">Résultat analytique mensuel simulé, à la clé de référence 60/40</caption>
+                  <thead><tr><th scope="col">Poste</th><th scope="col">Unité A</th><th scope="col">Unité B</th><th scope="col">Groupe</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">Chiffre d’affaires</th><td>500 000</td><td>350 000</td><td>850 000</td></tr>
+                    <tr><th scope="row">Charges directes</th><td>−290 000</td><td>−210 000</td><td>−500 000</td></tr>
+                    <tr><th scope="row">Autres charges communes</th><td>−58 000</td><td>−42 000</td><td>−100 000</td></tr>
+                    <tr><th scope="row">Salarié partagé</th><td data-out="sharedA">−12 000</td><td data-out="sharedB">−8 000</td><td>−20 000</td></tr>
+                    <tr class="pnl__total"><th scope="row">Résultat analytique (DH)</th><td data-out="resultAn">140 000</td><td data-out="resultBn">90 000</td><td>230 000</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="after">
+          <h3 class="h3">Une clé juste pour chaque nature de charge.</h3>
+          <ul class="keys">
+            <li data-fade><span class="keys__icon keys__icon--area" aria-hidden="true"></span><b>Locaux communs</b><span>→ surface occupée</span></li>
+            <li data-fade><span class="keys__icon keys__icon--docs" aria-hidden="true"></span><b>Administration</b><span>→ pièces traitées</span></li>
+            <li data-fade><span class="keys__icon keys__icon--energy" aria-hidden="true"></span><b>Énergie</b><span>→ consommation mesurée</span></li>
+            <li data-fade><span class="keys__icon keys__icon--licence" aria-hidden="true"></span><b>Licences logicielles</b><span>→ utilisation réelle</span></li>
+          </ul>
+          <p class="note">Simulation illustrative — données fictives. Clés documentées, révisées et validées&nbsp;; jamais une clé arbitraire unique. Le résultat analytique se rapproche de la comptabilité. Si les établissements relèvent de sociétés distinctes, refacturations, résultat comptable, fiscalité et règles de distribution ou de participation aux bénéfices nécessitent une validation appropriée.</p>
+          <a class="soft-link js-cta" href="mailto:collab@makerlab.academy?subject=Premi%C3%A8re%20rencontre%20%E2%80%94%20%C3%A9change%20sur%20vos%20%C3%A9tablissements"  data-cta-mode="email">Discutons de vos priorités →</a>
+        </div>
+      </section>
+
+      <!-- ============================ 06 — CONTRÔLE ============================ -->
+      <section class="scene control" id="controle" data-scene="control" aria-labelledby="control-title">
+        <div class="scene__pin control__pin">
+          <div class="scene__head scene__head--row">
+            <div>
+              <p class="chapter"><span>06</span>Intelligence de contrôle</p>
+              <h2 class="h2" id="control-title">La table a payé. <em>La caisse dit qu’elle a annulé.</em></h2>
+            </div>
+            <p class="lead">La fuite la plus discrète ne laisse aucun trou dans la caisse&nbsp;: une table règle 640&nbsp;DH en espèces, la famille n’a renvoyé qu’une bouteille d’eau, puis une annulation de 610&nbsp;DH est saisie après son départ. La caisse est «&nbsp;juste&nbsp;». Seul un système qui relie caisse, cuisine, stock et horaires voit que les plats ont bien été préparés, servis et consommés.</p>
+          </div>
+
+          <div class="pipeline" data-control>
+            <div class="pipe">
+              <div class="pipe__card" data-pipe><span class="pipe__k">Addition · table 7</span><b>640 DH</b><small>Payée en espèces à 21:48 · 4 couverts</small></div>
+              <span class="pipe__link" data-pipe-link></span>
+              <div class="pipe__card pipe__card--warn" data-pipe><span class="pipe__k">Annulation saisie</span><b>−610 DH</b><small>22:31 · motif «&nbsp;client a annulé&nbsp;»</small></div>
+              <span class="pipe__link" data-pipe-link></span>
+              <div class="pipe__card" data-pipe><span class="pipe__k">Cuisine &amp; stock</span><b>4 plats servis</b><small>Bons 21:02 – 21:15 · ingrédients sortis du stock</small></div>
+              <span class="pipe__link" data-pipe-link></span>
+              <div class="pipe__card pipe__card--engine" data-pipe><span class="pipe__k">Moteur de rapprochement</span><b>Caisse × cuisine × stock</b><small>Ce qui a été servi doit être payé</small><span class="scanline" data-scanline></span></div>
+            </div>
+
+            <div class="analysis window">
+              <div class="window__bar"><i></i><i></i><i></i><span>Analyse · table 7 · hier soir</span><em class="demo-pill">Démo · cas fictif</em></div>
+              <ul class="checks">
+                <li data-check class="ok"><span class="ico"></span>Seule demande réelle de la table&nbsp;: 1 eau minérale retirée à 20:55 · 30&nbsp;DH</li>
+                <li data-check class="ko"><span class="ico"></span>Annulation de 610&nbsp;DH saisie 43&nbsp;min après l’encaissement, table déjà libérée</li>
+                <li data-check class="ko"><span class="ico"></span>Les 4 plats ont été préparés, envoyés et le stock consommé&nbsp;: aucun retour en cuisine</li>
+                <li data-check class="ko"><span class="ico"></span>Même serveur&nbsp;: 9 annulations après encaissement ce mois-ci, contre 1 en moyenne dans l’équipe</li>
+              </ul>
+              <div class="verdict" data-verdict>
+                <span class="tag tag--amber">Statut · À vérifier · écart possible 610 DH</span>
+                <p><b>Les éléments ne concordent pas</b>&nbsp;: des plats servis et consommés ne s’annulent pas après le départ du client. Ce n’est pas une preuve&nbsp;: une erreur de saisie reste possible.</p>
+                <p class="verdict__action">Action proposée → dossier complet au directeur du restaurant : ticket, horaires, bons cuisine, stock.</p>
+              </div>
+              <div class="resolution" data-resolution>
+                <span class="tag tag--teal">22:40 · Dossier ouvert par le responsable</span>
+                <p>La décision lui revient. Nouvelle règle activée&nbsp;: toute annulation après encaissement exige la validation d’un responsable.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="after after--dark">
+          <ul class="chips">
+            <li>Annulations après encaissement</li><li>Remises et offerts sans validation</li><li>Plats servis non facturés</li><li>Écarts de caisse espèces</li><li>Sorties de stock sans vente</li><li>Chambre occupée non facturée</li><li>Minibar non déclaré</li><li>Livré ≠ commandé ≠ facturé</li>
+          </ul>
+          <p class="note note--dark">Le système ne sanctionne personne&nbsp;: il rassemble les preuves et pose la question à la bonne personne. La plupart des écarts ont une explication honnête&nbsp;; ceux qui n’en ont pas ne passent plus inaperçus. La décision reste toujours humaine.</p>
+        </div>
+      </section>
+
+      <!-- ============================ 07 — QUI GAGNE, QUI PERD ============================ -->
+      <section class="scene ledger theme-paper" id="gains" data-scene="ledger" aria-labelledby="ledger-title">
+        <div class="scene__pin ledger__pin">
+          <div class="scene__head scene__head--row">
+            <div>
+              <p class="chapter"><span>07</span>Qui gagne, qui perd</p>
+              <h2 class="h2" id="ledger-title">Qui fait gagner de l’argent à votre hôtel, <em>et qui en fait perdre</em>&#8239;?</h2>
+            </div>
+            <p class="lead">Chaque dirham est suivi jusqu’à sa source&nbsp;: point de vente, produit, fournisseur, service. Ce qui crée de la valeur ressort, ce qui en détruit aussi, avec le détail pour agir.</p>
+          </div>
+          <div class="window window--light ledger__win" data-ledger>
+            <div class="window__bar"><i></i><i></i><i></i><span>Contribution du mois · en DH</span><em class="demo-pill">Démo · données fictives</em></div>
+            <div class="ledger__body">
+              <ol class="ledger__tabs" data-ledger-tabs aria-hidden="true"></ol>
+              <p class="ledger__caption" data-ledger-caption></p>
+              <p class="ledger__axis" aria-hidden="true"><span class="ledger__lose">← Fait perdre</span><span class="ledger__win-l">Fait gagner →</span></p>
+              <ol class="ledger__rows" data-ledger-rows>
+                <li class="lrow"><span class="lrow__l">Restaurant<small>Marge solide, midi et soir</small></span><span class="lrow__bar"></span><b class="lrow__v">+38&#8239;400</b></li>
+                <li class="lrow"><span class="lrow__l">Bar<small>Cocktails maison très rentables</small></span><span class="lrow__bar"></span><b class="lrow__v">+21&#8239;600</b></li>
+                <li class="lrow"><span class="lrow__l">Spa<small>Porté par les clients de l’hôtel</small></span><span class="lrow__bar"></span><b class="lrow__v">+9&#8239;800</b></li>
+                <li class="lrow"><span class="lrow__l">Café du lobby<small>Rentable, mais à peine</small></span><span class="lrow__bar"></span><b class="lrow__v">+2&#8239;900</b></li>
+                <li class="lrow"><span class="lrow__l">Room service<small>Personnel de nuit non couvert</small></span><span class="lrow__bar"></span><b class="lrow__v">−4&#8239;200</b></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+        <p class="after statement statement--paper">Pas pour désigner des coupables&nbsp;: pour savoir <strong>où agir en premier</strong>.</p>
+      </section>
+
+      <!-- ============================ 08 — OPÉRATIONS ============================ -->
+      <section class="scene ops" id="operations" data-scene="ops" aria-labelledby="ops-title">
+        <div class="scene__pin ops__pin">
+          <div class="scene__head scene__head--row">
+            <div>
+              <p class="chapter"><span>08</span>Intelligence opérationnelle</p>
+              <h2 class="h2" id="ops-title">Une intelligence qui aide vos équipes à <em>se coordonner</em>.</h2>
+            </div>
+            <p class="lead">Suivre une demande de sa création à sa résolution, rapprocher les informations des services, signaler ce qui demande un responsable. Vos équipes gardent la main.</p>
+          </div>
+
+          <div class="window ops__app" data-ops>
+            <div class="window__bar"><i></i><i></i><i></i><span>Supervision opérationnelle · aujourd’hui</span><em class="demo-pill">Démo · scénario fictif</em></div>
+            <div class="ops__body">
+              <div class="floor" aria-hidden="true">
+                <p class="floor__title">2<sup>e</sup> étage</p>
+                <div class="floor__grid" data-floor></div>
+                <div class="arrival"><span class="pulse-dot"></span>Arrivée prévue 15:00 · ch. 204</div>
+              </div>
+              <div class="board" aria-hidden="true">
+                <div class="board__cols" data-board>
+                  <div class="board__col"><p>Reçue</p></div>
+                  <div class="board__col"><p>Affectée</p></div>
+                  <div class="board__col"><p>En cours</p></div>
+                  <div class="board__col"><p>Vérification</p></div>
+                  <div class="board__col"><p>Clôturée</p></div>
+                  <div class="ticket" data-ticket><span class="tag tag--amber" data-ticket-tag>Maintenance</span><b>Climatisation · ch. 204</b><small data-ticket-who>Non affectée</small></div>
+                </div>
+                <div class="decision" data-decision><span class="avatar avatar--sm">R</span><p><b>Décision du responsable</b> faire traiter l’intervention en priorité. Aucune réservation n’est modifiée automatiquement.</p></div>
+              </div>
+              <ol class="feed" data-feed>
+                <li><time>13:05</time><span>Housekeeping</span>Ménage de la 204 terminé.</li>
+                <li><time>13:08</time><span>Maintenance</span>Intervention ouverte : climatisation.</li>
+                <li><time>13:09</time><span>Superviseur</span>Arrivée 15:00 sur la 204 → réception informée.</li>
+                <li><time>13:15</time><span>Responsable</span>Intervention priorisée, technicien affecté.</li>
+                <li><time>14:05</time><span>Housekeeping</span>Contrôle de la chambre par la gouvernante.</li>
+                <li><time>14:20</time><span>Réception</span>Chambre 204 prête avant l’arrivée.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+        <p class="after after--dark note note--dark">Aussi&nbsp;: demandes non traitées, maintenance préventive fondée sur l’historique, priorités du jour, réclamations récurrentes, préparation des arrivées. Aucune surveillance invasive, aucune sanction automatique.</p>
+      </section>
+
+      <!-- ============================ 09 — LE SEUIL ============================ -->
+      <section class="scene threshold" id="experience" data-scene="threshold" aria-labelledby="threshold-title">
+        <div class="scene__pin threshold__pin">
+          <div class="threshold__aperture" data-aperture aria-hidden="true"></div>
+          <p class="chapter chapter--center"><span>09</span>L’expérience</p>
+          <h2 class="threshold__title" id="threshold-title" data-words>Et si cette même intelligence sublimait aussi l’expérience de vos clients&#8239;?</h2>
+          <p class="threshold__quote" data-fade>Le luxe ne réside pas dans la multiplication des écrans. Il réside dans la simplicité, l’attention et l’anticipation — tout en préservant la relation humaine.</p>
+        </div>
+      </section>
+
+      <!-- ============================ 10 — VISITE ============================ -->
+      <section class="scene visit" id="visite" data-scene="visit" aria-labelledby="visit-title">
+        <div class="scene__pin visit__pin">
+          <div class="scene__head scene__head--row">
+            <div>
+              <p class="chapter"><span>10</span>Avant l’arrivée</p>
+              <h2 class="h2" id="visit-title">Faire entrer vos futurs clients dans l’hôtel, <em>avant leur séjour</em>.</h2>
+            </div>
+            <p class="lead">Depuis votre site, un voyageur entre dans une chambre, explore une suite, découvre le spa — et se projette. Une expérience de découverte qui rassure et accompagne vers la réservation.</p>
+          </div>
+
+          <div class="browser" data-visit>
+            <div class="browser__bar"><i></i><i></i><i></i><span class="browser__url">votre-site · visite immersive</span><em class="demo-pill">Rendu filaire de démonstration</em></div>
+            <div class="browser__body">
+              <div class="twin" data-twin>
+                <svg class="twin__svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" data-twin-svg aria-hidden="true"></svg>
+                <div class="twin__spots" data-twin-spots aria-hidden="true"></div>
+                <p class="twin__room" data-twin-room>Suite</p>
+              </div>
+              <aside class="twin__side">
+                <ol class="twin__list" data-twin-list>
+                  <li>Suite</li><li>Salle de bain</li><li>Rooftop</li><li>Spa</li>
+                </ol>
+                <div class="mini-chat">
+                  <p class="bubble bubble--guest">Cette suite a-t-elle un bureau&#8239;?</p>
+                  <p class="bubble bubble--ai">Oui&nbsp;: un espace de travail avec éclairage dédié. Souhaitez-vous voir les disponibilités&#8239;?</p>
+                </div>
+              </aside>
+            </div>
+          </div>
+          <p class="note note--dark visit__note">Ce que vous voyez&nbsp;: un rendu filaire 3D dessiné pour la démonstration — aucune représentation de vos établissements. Une vraie visite demanderait une captation 360° ou un relevé 3D de vos espaces.</p>
+        </div>
+      </section>
+
+      <!-- ============================ 11 — CONCIERGE ============================ -->
+      <section class="scene concierge" id="concierge" data-scene="concierge" aria-labelledby="concierge-title">
+        <div class="scene__pin concierge__pin">
+          <div class="concierge__side">
+            <p class="chapter"><span>11</span>Pendant le séjour</p>
+            <h2 class="h2" id="concierge-title">Un concierge qui comprend, <em>à toute heure</em>.</h2>
+            <p class="lead">Le client demande, dans sa langue. L’intelligence comprend, transmet au bon service, suit le traitement — et passe la main à un collaborateur dès que nécessaire.</p>
+            <p class="note note--dark">La voix&nbsp;? Possible via QR code, téléphone ou tablette, toujours activée par le client. Jamais d’écoute permanente. Aucune disponibilité ni aucun prix ne sont inventés&nbsp;: l’équipe confirme.</p>
+          </div>
+
+          <div class="concierge__stage" data-concierge>
+            <div class="tablet">
+              <div class="tablet__head"><span class="tablet__logo">Concierge</span><em class="demo-pill">Démo · réponses scénarisées</em></div>
+              <ol class="chat" data-chat>
+                <li class="bubble bubble--ai">Bonsoir. Que puis-je faire pour vous&#8239;?</li>
+                <li class="bubble bubble--guest" data-msg="0">Pourriez-vous apporter deux serviettes supplémentaires&#8239;?</li>
+                <li class="bubble bubble--ai" data-msg="0">Bien sûr. Je transmets au service d’étage. Souhaitez-vous qu’elles soient déposées maintenant&#8239;?</li>
+                <li class="bubble bubble--action" data-msg="0">✓ Demande transmise — Service d’étage</li>
+                <li class="bubble bubble--guest" data-msg="1">Puis-je réserver un massage demain en fin d’après-midi&#8239;?</li>
+                <li class="bubble bubble--ai" data-msg="1">Je transmets votre demande au spa. L’équipe vous confirmera le créneau disponible et le tarif.</li>
+                <li class="bubble bubble--action" data-msg="1">↗ Demande envoyée — Spa · confirmation par l’équipe</li>
+                <li class="bubble bubble--guest" data-msg="2">Je préférerais parler à quelqu’un pour mon transfert.</li>
+                <li class="bubble bubble--human" data-msg="2">Un membre de la réception prend le relais (simulation).</li>
+              </ol>
+            </div>
+            <div class="route" aria-hidden="true">
+              <svg class="route__svg" viewBox="0 0 400 520" preserveAspectRatio="none" data-route-svg>
+                <path id="route-0" d="M0 260C140 260 160 90 330 90" />
+                <path id="route-1" d="M0 260C140 260 200 260 330 260" />
+                <path id="route-2" d="M0 260C140 260 160 430 330 430" />
+              </svg>
+              <div class="route__node is-on" data-route="0" style="--y:17%"><b>Service d’étage</b><small data-route-status>Transmis · en cours</small></div>
+              <div class="route__node is-on" data-route="1" style="--y:50%"><b>Spa</b><small data-route-status>Confirmation par l’équipe</small></div>
+              <div class="route__node is-on" data-route="2" style="--y:83%"><b>Réception</b><small data-route-status>Relais humain · réception</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 12 — PARCOURS CLIENT ============================ -->
+      <section class="scene journey theme-paper" id="parcours" data-scene="journey" aria-labelledby="journey-title">
+        <div class="scene__pin journey__pin">
+          <div class="scene__head scene__head--row">
+            <div>
+              <p class="chapter"><span>12</span>Luxe personnalisé</p>
+              <h2 class="h2" id="journey-title">Une attention <em>qui se ressent</em>.</h2>
+            </div>
+            <p class="lead">Avec les préférences que vos clients acceptent de partager, vos équipes préparent un accueil plus personnel — sans que le client ait à répéter.</p>
+          </div>
+          <div class="track-wrap">
+            <div class="track" data-track>
+              <article class="panel">
+                <p class="panel__when"><span>01</span>Avant l’arrivée</p>
+                <div class="card card--pref"><span class="tag tag--navy">Préférence partagée · consentement ✓</span><p>« Oreiller ferme, étage calme si possible. »</p></div>
+                <div class="card"><span class="tag tag--navy">Assistant de réservation · multilingue</span><p>Questions traitées sur votre site ; demande de transfert transmise aux équipes.</p></div>
+              </article>
+              <article class="panel">
+                <p class="panel__when"><span>02</span>Pendant le séjour</p>
+                <div class="card card--done"><span class="tag tag--teal">Attention préparée</span><p>Oreiller ferme en chambre · étage calme attribué selon disponibilité.</p></div>
+                <div class="suggest">
+                  <div class="suggest__item"><b>Spa</b><small>Soin du soir</small></div>
+                  <div class="suggest__item"><b>Brasserie</b><small>Table à 20:30</small></div>
+                  <div class="suggest__item"><b>Rooftop</b><small>Coucher de soleil</small></div>
+                </div>
+                <p class="card__note">Surclassement : selon disponibilité et règles tarifaires, validé si nécessaire.</p>
+              </article>
+              <article class="panel">
+                <p class="panel__when"><span>03</span>Après le séjour</p>
+                <div class="card">
+                  <span class="tag tag--navy">Synthèse des retours · exemple fictif</span>
+                  <div class="sentiment"><p><span>Accueil</span><i style="--v:92%"></i></p><p><span>Chambre</span><i style="--v:84%"></i></p><p><span>Petit-déjeuner</span><i style="--v:71%"></i></p><p><span>Bruit</span><i class="low" style="--v:48%"></i></p></div>
+                </div>
+                <p class="card__note">Invitation à revenir, dans le respect des permissions de communication. Ni biométrie, ni profilage caché.</p>
+              </article>
+              <article class="panel panel--wide">
+                <p class="panel__when"><span>04</span>Séminaires et groupes</p>
+                <div class="mail"><p class="mail__meta">De : organisatrice d’un séminaire (fictif)</p><p>« 25 chambres, une salle de réunion, les déjeuners et des transferts depuis l’aéroport. Pourriez-vous nous faire une proposition&#8239;? »</p></div>
+                <div class="draft">
+                  <p class="draft__h">Proposition préparée <span class="tag tag--amber">Brouillon · non envoyé</span></p>
+                  <p><span>25 chambres · 2 nuits</span><em>disponibilité à vérifier</em></p>
+                  <p><span>Salle de réunion</span><em>configuration à préciser</em></p>
+                  <p><span>Déjeuners · 25 pers.</span><em>tarif à valider</em></p>
+                  <p><span>Transferts aéroport</span><em>à confirmer</em></p>
+                  <p class="draft__f">Tarifs et disponibilités validés par votre commercial avant tout envoi.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 13 — DIRECTION ============================ -->
+      <section class="scene copilot" id="direction" data-scene="copilot" aria-labelledby="copilot-title">
+        <div class="scene__pin copilot__pin">
+          <div class="scene__head scene__head--row">
+            <div>
+              <p class="chapter"><span>13</span>Un seul système</p>
+              <h2 class="h2" id="copilot-title">Pas dix écrans. <em>Une conversation.</em></h2>
+            </div>
+            <div class="copilot__intro">
+              <p class="lead">Posez la question avec vos mots, à l’écrit ou à la voix. Le système répond à partir de tout votre business&nbsp;: caisse, cuisine, stock, fournisseurs, chambres, équipes. Sources à l’appui.</p>
+              <ul class="tools" data-tools aria-label="Ce que la conversation remplace">
+                <li>Logiciel hôtelier</li><li>Caisse</li><li>Stock</li><li>Tableurs fournisseurs</li><li>Rapports par e-mail</li><li>Groupes WhatsApp</li><li>Tablettes</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="window dash" data-dash>
+            <div class="window__bar"><i></i><i></i><i></i><span>Un seul système · tout votre business</span><em class="demo-pill">Démo · données fictives</em></div>
+            <div class="dash__body">
+              <div class="dash__main">
+                <div class="kpis">
+                  <div class="kpi"><small>Occupation hier · A</small><b data-count="82" data-suffix=" %">82 %</b><i class="spark" data-spark="70,74,79,76,81,85,82"></i></div>
+                  <div class="kpi"><small>Occupation hier · B</small><b data-count="74" data-suffix=" %">74 %</b><i class="spark" data-spark="66,69,71,73,70,76,74"></i></div>
+                  <div class="kpi"><small>Arrivées aujourd’hui</small><b data-count="49">49</b><i class="spark" data-spark="38,41,45,40,47,52,49"></i></div>
+                  <div class="kpi kpi--alert"><small>Points de vigilance</small><b data-count="3">3</b><i class="kpi__sub">dont 1 annulation à vérifier</i></div>
+                </div>
+                <div class="chart">
+                  <p class="chart__title">Occupation · 7 derniers jours <span><i class="sw sw--a"></i>A <i class="sw sw--b"></i>B</span></p>
+                  <svg viewBox="0 0 600 180" class="chart__svg" data-chart aria-hidden="true"></svg>
+                </div>
+                <div class="month">
+                  <p class="chart__title">Rentabilité du mois · clé de référence 60/40</p>
+                  <div class="hbars">
+                    <p><span>Unité A</span><i style="--v:100%"><b>140 000 DH · 28 %</b></i></p>
+                    <p><span>Unité B</span><i class="b" style="--v:64.3%"><b>90 000 DH · 25,7 %</b></i></p>
+                  </div>
+                </div>
+              </div>
+              <div class="assistant">
+                <p class="assistant__h"><span class="pulse-dot pulse-dot--gold"></span>Votre système · posez votre question</p>
+                <ol class="assistant__thread" data-assistant>
+                  <li class="qa" data-qa>
+                    <p class="qa__q">Qui a fait le plus d’annulations après encaissement ce mois-ci&#8239;?</p>
+                    <p class="qa__a">Un serveur du service du soir concentre 9 des 13 annulations après encaissement, pour 2&#8239;140&nbsp;DH. Hier, table 7&nbsp;: plats servis, stock consommé, puis 610&nbsp;DH annulés. Ce sont des signaux, pas une preuve&nbsp;: je prépare le dossier pour le responsable.</p>
+                    <p class="qa__src">Sources : caisse · bons cuisine · mouvements de stock</p>
+                  </li>
+                  <li class="qa" data-qa>
+                    <p class="qa__q">Combien m’a coûté le gaspillage en cuisine cette semaine&#8239;?</p>
+                    <p class="qa__a">Environ 4&#8239;300&nbsp;DH d’écart entre ce que les fiches techniques prévoient et ce qui est sorti du stock. Le saumon et les fruits frais en font les deux tiers.</p>
+                    <p class="qa__src">Sources : fiches techniques · stock · ventes</p>
+                  </li>
+                  <li class="qa" data-qa>
+                    <p class="qa__q">Quel fournisseur a augmenté ses prix sans prévenir&#8239;?</p>
+                    <p class="qa__a">Le fournisseur de boissons&nbsp;: +9&nbsp;% sur 14 références depuis février, jamais répercutés sur vos cartes. Impact estimé&nbsp;: 1&#8239;900&nbsp;DH par mois.</p>
+                    <p class="qa__src">Sources : factures fournisseurs · cartes · ventes</p>
+                  </li>
+                  <li class="qa" data-qa>
+                    <p class="qa__q">Quel point de vente me fait perdre de l’argent&#8239;?</p>
+                    <p class="qa__a">Le room service&nbsp;: −4&#8239;200&nbsp;DH ce mois-ci, une fois le personnel de nuit imputé. Le café du lobby reste rentable, de justesse&nbsp;: +2&#8239;900&nbsp;DH.</p>
+                    <p class="qa__src">Sources : caisse · plannings · clé de répartition</p>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="after after--dark statement">Un écosystème qui relie tout votre business, à 360°. <strong>Et qui vous répond dans votre langue.</strong></p>
+      </section>
+
+      <!-- ============================ 14 — DÉMARCHE ============================ -->
+      <section class="scene roadmap theme-paper" id="demarche" data-scene="roadmap" aria-labelledby="roadmap-title">
+        <div class="scene__pin roadmap__pin">
+          <div class="scene__head scene__head--row">
+            <div>
+              <p class="chapter"><span>14</span>La démarche</p>
+              <h2 class="h2" id="roadmap-title">Commencer par ce qui compte <em>vraiment</em>.</h2>
+            </div>
+            <p class="lead">Ni tout remplacer, ni tout transformer du jour au lendemain. Un premier besoin, des données vérifiées, une utilité mesurée.</p>
+          </div>
+          <div class="roadmap__grid">
+            <ol class="road" data-road>
+              <li data-road-step><span class="road__n">1</span><div><b>Comprendre</b>Vos systèmes, vos processus, vos priorités, les irritants de vos équipes.</div></li>
+              <li data-road-step><span class="road__n">2</span><div><b>Connecter</b>Données et droits vérifiés, exports ou intégrations adaptés, règles métiers et source de vérité.</div></li>
+              <li data-road-step><span class="road__n">3</span><div><b>Expérimenter</b>Un pilote limité, validation humaine, indicateurs de référence, critères de réussite convenus.</div></li>
+              <li data-road-step><span class="road__n">4</span><div><b>Faire évoluer</b>Déploiement progressif des modules validés, formation si nécessaire, suivi des résultats.</div></li>
+            </ol>
+            <div class="layers" aria-hidden="true" data-layers>
+              <div class="layer layer--4" data-layer><span>Modules validés, déployés progressivement</span></div>
+              <div class="layer layer--3" data-layer><span>Pilote · validation humaine</span></div>
+              <div class="layer layer--2" data-layer><span>Connecteurs · règles · source de vérité</span></div>
+              <div class="layer layer--1" data-layer><span>Cartographie de vos processus</span></div>
+              <div class="layer layer--base"><span>PMS</span><span>Caisse</span><span>Comptabilité</span><span>Paie &amp; temps</span><em>Vos logiciels actuels restent en place</em></div>
+            </div>
+          </div>
+          <div class="doors">
+            <p class="doors__h">Trois portes d’entrée possibles</p>
+            <div class="door"><span>I</span>Rentabilité par établissement</div>
+            <div class="door"><span>II</span>Contrôle des encaissements et charges</div>
+            <div class="door"><span>III</span>Expérience client et qualité</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="marquee marquee--gold" data-marquee data-direction="-1" aria-hidden="true">
+        <div class="marquee__track"><span>Comprendre</span><i></i><span class="o">Connecter</span><i></i><span>Expérimenter</span><i></i><span class="o">Faire évoluer</span><i></i></div>
+      </div>
+
+      <!-- ============================ 15 — RENCONTRE ============================ -->
+      <section class="scene meeting" id="rencontre" data-scene="meeting" aria-labelledby="meeting-title">
+        <div class="meeting__inner">
+          <div class="meeting__lockup" aria-hidden="true"><img class="client-logo" src="https://fourteenhotels.com/wp-content/uploads/2024/12/fourteen_logo_hotels_white.svg" alt="Fourteen Hotels" referrerpolicy="no-referrer" decoding="async" onerror="this.outerHTML='<span class=&quot;client-logo-text&quot;>Fourteen Hotels</span>'"></div>
+          <p class="chapter chapter--center"><span>15</span>Rencontre</p>
+          <h2 class="meeting__title" id="meeting-title" data-split>Et si nous imaginions ensemble la prochaine étape de vos établissements&#8239;?</h2>
+          <p class="meeting__lead" data-fade>Chaque hôtel a son identité, ses contraintes, sa manière de servir. Avant de proposer une solution, nous souhaitons comprendre votre réalité — et identifier ensemble ce qui aurait le plus de sens.</p>
+          <a class="btn btn--gold btn--xl js-cta" data-magnetic data-cursor="Rencontrons-nous" href="mailto:collab@makerlab.academy?subject=Premi%C3%A8re%20rencontre%20%E2%80%94%20%C3%A9change%20sur%20vos%20%C3%A9tablissements"  data-cta-mode="email">Planifier notre première rencontre</a>
+          <p class="meeting__micro">Un premier échange de découverte. Durée proposée&nbsp;: 30 minutes, à votre convenance.</p>
+
+
+          <ul class="meeting__agenda"><li>Comprendre votre organisation</li><li>Prioriser une opportunité</li><li>Définir un premier pilote utile</li></ul>
+          <p class="meeting__sign">Une technologie au service de votre vision. <span>Une intelligence au service de l’hospitalité.</span></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer__brand">Une proposition de transformation intelligente</p>
+      <p>Toutes les démonstrations sont illustratives&nbsp;: unités, montants, scènes, conversations et opérations sont fictifs, et aucune n’est connectée à un système réel. Les visuels ne représentent pas vos établissements.</p>
+      <p>Proposition préparée à l’attention de la direction de Fourteen Hotels. Aucune affiliation ni partenariat n’est sous-entendu. Le nom et le logo de Fourteen Hotels identifient le destinataire de cette proposition.</p>
+      <p>© 2026</p>
+    </footer>
+
+    <a class="mobile-cta js-cta" href="mailto:collab@makerlab.academy?subject=Premi%C3%A8re%20rencontre%20%E2%80%94%20%C3%A9change%20sur%20vos%20%C3%A9tablissements"  data-cta-mode="email" data-mobile-cta>Échangeons sur vos établissements</a>
+  </body>
+</html>

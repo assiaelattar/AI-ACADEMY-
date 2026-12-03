@@ -35,3 +35,19 @@ Vercel configuration builds the site into `dist`. Sign in to the intended Vercel
 ## Verification
 
 Build and JavaScript syntax checks passed. Browser checks covered studio tab switching, portfolio category filtering, project dialogs, desktop layout, 390px mobile layout, navigation menu, horizontal overflow and console errors.
+
+## Hotel landing page
+
+`/build/hotellerie-intelligente/` contains the production static bundle from
+`C:/Users/user/Documents/hotellerie-intelligente`. Build that source with:
+
+```powershell
+$env:PUBLIC_SITE_URL='https://ai.makerlab.academy/build/hotellerie-intelligente/'
+$env:CONTACT_EMAIL='collab@makerlab.academy'
+npm run build -- --base=/build/hotellerie-intelligente/
+```
+
+Replace only `build/hotellerie-intelligente/` with its `dist/` contents, then run
+this repository's `npm run build`. Hostinger deploys `codex/future-makers`.
+The main page and its assets are preserved. The meeting links open an email
+application; this landing page has no submission backend.
