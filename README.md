@@ -51,3 +51,13 @@ Replace only `build/hotellerie-intelligente/` with its `dist/` contents, then ru
 this repository's `npm run build`. Hostinger deploys `codex/future-makers`.
 The main page and its assets are preserved. The meeting links open an email
 application; this landing page has no submission backend.
+
+## Training questionnaire and private dashboard
+
+Hostinger serves `/training/` and `/training/admin/` from this branch.
+`training-files.json` maps the `training-*` source files to their output paths.
+The build copies only these public frontend files. The database and authenticated
+API run in the separate MakerLab Training Supabase project. No admin password,
+service key, test answers or backend setup credentials are stored in this repo.
+Company sessions, responses and access controls are maintained by that API.
+Run `npm run build` to include the questionnaire in every Hostinger deployment.

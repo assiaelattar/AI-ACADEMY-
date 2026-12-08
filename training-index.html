@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Réunion de cadrage IA — MakerLab Training</title>
+<meta name="theme-color" content="#0A0B0A">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Crect width='64' height='64' rx='14' fill='%230A0B0A'/%3E%3Ccircle cx='32' cy='32' r='22' stroke='%23F2F0E9' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='12' stroke='%23F2F0E9' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='5.5' fill='%234CFF00'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..800;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/form.css">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="top">
+    <a class="logo" href="#" data-act="home" aria-label="MakerLab Training, retour à l’accueil du formulaire">
+      <svg class="sym" width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="27" stroke="currentColor" stroke-width="3.4" stroke-dasharray="137.4 22 200" stroke-linecap="round"/>
+        <circle cx="32" cy="32" r="16.5" stroke="currentColor" stroke-width="3.4" stroke-dasharray="85.4 14.4 200" stroke-linecap="round"/>
+        <circle cx="32" cy="32" r="7" fill="#4CFF00"/>
+        <path d="M34.6 29.4 L59 5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M52.5 5 H59 V11.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="logo-word"><b>MakerLab</b><span>Training</span></span>
+    </a>
+    <div class="progress" id="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <span class="count mono" id="count" aria-live="polite"></span>
+    <span class="saved mono" id="saved" aria-live="polite"></span>
+  </header>
+
+  <main class="stage" id="stage" tabindex="-1"></main>
+
+  <footer class="nav" id="nav">
+    <button class="btn btn-ghost" id="back" type="button">
+      <svg viewBox="0 0 20 20" class="arr" aria-hidden="true"><path d="M16 10H4M9 5l-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Retour</span>
+    </button>
+    <button class="btn btn-skip" id="skip" type="button">Passer</button>
+    <button class="btn btn-primary" id="next" type="button">
+      <span id="nextLabel">Continuer</span>
+      <svg viewBox="0 0 20 20" class="arr" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </footer>
+</div>
+<script src="js/config.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/start.js"></script>
+</body>
+</html>

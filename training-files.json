@@ -1,0 +1,13 @@
+{
+  "training-headers.htaccess": "training/.htaccess",
+  "training-index.html": "training/index.html",
+  "training-admin-admin.css": "training/admin/admin.css",
+  "training-admin-admin.js": "training/admin/admin.js",
+  "training-admin-csv.mjs": "training/admin/csv.mjs",
+  "training-admin-index.html": "training/admin/index.html",
+  "training-css-form.css": "training/css/form.css",
+  "training-js-app.js": "training/js/app.js",
+  "training-js-config.js": "training/js/config.js",
+  "training-js-questions.js": "training/js/questions.js",
+  "training-js-start.js": "training/js/start.js"
+}
