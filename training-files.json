@@ -10,5 +10,6 @@
   "training-js-config.js": "training/js/config.js",
   "training-js-questions.js": "training/js/questions.js",
   "training-js-start.js": "training/js/start.js",
-  "training-og-training-v1.jpg": "training/og-training-v1.jpg"
+  "training-og-training-v1.jpg": "training/og-training-v1.jpg",
+  "training-js-routing.mjs": "training/js/routing.mjs"
 }

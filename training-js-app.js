@@ -22,6 +22,7 @@
   var returnToSummary = false, autoTimer = null, savedTimer = null;
 
   function save() {
+    if(S.adaptive) window.TrainingRouting.pruneAnswers(S,A);
     state.updatedAt = new Date().toISOString();
     try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* navigation privée : on garde en mémoire */ }
     DATA.current = buildResponse();
@@ -31,6 +32,7 @@
 
   /* ---------- écrans ---------- */
   function skipped(q) {
+    if(window.TrainingRouting) return !window.TrainingRouting.visible(q,A);
     if (!q.skipIf) return false;
     return Object.keys(q.skipIf).some(function (k) {
       var v = A[k], w = q.skipIf[k];
@@ -49,7 +51,9 @@
 
   function hasValue(v) { return Array.isArray(v) ? v.some(function (x) { return x && String(x).trim(); }) : v !== undefined && v !== null && String(v).trim() !== ''; }
   function valid(q) {
+    q=window.TrainingRouting.resolveQuestion(q,A);
     var v = A[q.id];
+    if(q.options && v!==undefined && (Array.isArray(v)?v.some(function(x){return !q.options.includes(x);}):!q.options.includes(v))) return false;
     if (q.type === 'missions') return Array.isArray(v) && v.length === q.count && v.every(function(x) { return typeof x === 'string' && x.trim(); });
     if (q.optional) return true;
     if (!hasValue(v)) return false;
@@ -148,7 +152,7 @@
     var h = el('h1', 'h-xl'); h.innerHTML = 'Où en est l’équipe avec l’<em>IA</em> ?'; scr.appendChild(h);
     scr.appendChild(el('p', 'intro-lead', 'Quelques minutes pour nous dire comment tu travailles, ce qui te prend du temps et ce que tu sais déjà de l’IA. Tes réponses nous aident à choisir par où commencer avec ton équipe.'));
     var f = el('div', 'facts');
-    [['7', 'sections'], ['≈ 10', 'minutes'], ['1', 'question par écran']].forEach(function (x) {
+    [[String(S.sections.length), 'sections'], [S.adaptive?'5–7':'≈ 10', 'minutes'], ['1', 'question par écran']].forEach(function (x) {
       var p = el('span', 'fact'); p.appendChild(el('b', null, x[0])); p.appendChild(document.createTextNode(' ' + x[1])); f.appendChild(p);
     });
     scr.appendChild(f);
@@ -175,6 +179,7 @@
   }
 
   function renderQuestion(scr, q) {
+    q=window.TrainingRouting.resolveQuestion(q,A);
     scr.appendChild(eyebrow(q));
     if (q.type === 'level') return renderLevel(scr, q);
     var title = q.title;
@@ -224,6 +229,7 @@
     q.options.forEach(function (o, idx) {
       var b = optButton(o, idx, false); wrap.appendChild(b); setKey(b, A[q.id] === o, idx);
       b.addEventListener('click', function () {
+        if(S.adaptive && A[q.id]!==o && ['department','q1_poste'].includes(q.id)){delete A.job_tasks;delete A.job_tasks_autre;delete A.job_other;if(q.id==='department')delete A.q1_poste;}
         A[q.id] = o;
         [].forEach.call(wrap.children, function (c, j) { setKey(c, j === idx, j); });
         b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
@@ -266,6 +272,7 @@
   }
 
   function fScale(body, q) {
+    if(q.labels)q=Object.assign({},q,{min:q.labels[0],max:q.labels[1]});
     var wrap = el('div', 'scale'); wrap.setAttribute('role', 'radiogroup'); wrap.setAttribute('aria-labelledby', 'qt'); body.appendChild(wrap);
     [1, 2, 3, 4, 5].forEach(function (n) {
       var b = el('button', 'opt', String(n)); b.type = 'button'; b.setAttribute('role', 'radio');
