@@ -148,7 +148,7 @@
 
   function renderIntro(scr) {
     scr.insertAdjacentHTML('beforeend', targetSvg());
-    scr.appendChild(el('p', 'eyebrow mono', window.TRAINING_INVITATION.company + ' · ' + window.TRAINING_INVITATION.title));
+    scr.appendChild(el('p', 'eyebrow mono', (window.TRAINING_INVITATION.workspace?.name||'MakerLab')+' / '+window.TRAINING_INVITATION.company + ' · ' + window.TRAINING_INVITATION.title));
     var h = el('h1', 'h-xl'); h.innerHTML = 'Où en est l’équipe avec l’<em>IA</em> ?'; scr.appendChild(h);
     scr.appendChild(el('p', 'intro-lead', 'Quelques minutes pour nous dire comment tu travailles, ce qui te prend du temps et ce que tu sais déjà de l’IA. Tes réponses nous aident à choisir par où commencer avec ton équipe.'));
     var f = el('div', 'facts');
@@ -156,7 +156,7 @@
       var p = el('span', 'fact'); p.appendChild(el('b', null, x[0])); p.appendChild(document.createTextNode(' ' + x[1])); f.appendChild(p);
     });
     scr.appendChild(f);
-    scr.appendChild(el('p','note','Tes réponses nominatives sont utilisées par les formateurs MakerLab pour préparer la formation. Elles sont stockées dans notre base Supabase en région Paris et accessibles aux administrateurs autorisés. Les autres participants ne peuvent pas les lire. Ne saisis aucun secret ni donnée sensible. Pour demander une correction ou une suppression, contacte ton formateur. Le brouillon reste sur cet appareil jusqu’à l’envoi.'));
+    scr.appendChild(el('p','note','Tes réponses nominatives sont utilisées pour préparer la formation. Elles sont stockées dans notre base Supabase en région Paris et accessibles aux administrateurs autorisés de l’espace organisateur ainsi qu’à l’équipe MakerLab qui administre la plateforme. Les autres participants ne peuvent pas les lire. Ne saisis aucun secret ni donnée sensible. Pour demander une correction ou une suppression, contacte ton formateur. Le brouillon reste sur cet appareil jusqu’à l’envoi.'));
     var n = Object.keys(A).length;
     if (n) {
       var r = el('p', 'resume');
