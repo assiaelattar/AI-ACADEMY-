@@ -9,5 +9,6 @@
   "training-js-app.js": "training/js/app.js",
   "training-js-config.js": "training/js/config.js",
   "training-js-questions.js": "training/js/questions.js",
-  "training-js-start.js": "training/js/start.js"
+  "training-js-start.js": "training/js/start.js",
+  "training-og-training-v1.jpg": "training/og-training-v1.jpg"
 }
