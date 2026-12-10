@@ -2,6 +2,14 @@
 (function () {
   'use strict';
   var S = window.AIM_FORM_SCHEMA;
+  var organizer = window.TRAINING_INVITATION.workspace;
+  if (organizer?.slug === 'aimperformance') {
+    var logo = document.querySelector('.top .logo');
+    logo.querySelector('.logo-word b').textContent = 'AIM';
+    logo.querySelector('.logo-word > span').textContent = 'Performance';
+    logo.setAttribute('aria-label', 'AIM Performance, retour à l’accueil du formulaire');
+    document.title = 'Réunion de cadrage IA — AIM Performance';
+  }
   var DATA = window.AIM_FORM_DATA = window.AIM_FORM_DATA || { form: S.id, version: S.version, current: null, responses: [] };
   var KEY = 'makerlab-training:' + window.TRAINING_INVITATION.id + ':v' + S.version;
   var LETTERS = 'ABCDEFGHIJKLMNOP';
@@ -364,7 +372,7 @@
 
   function renderDone(scr) {
     scr.insertAdjacentHTML('beforeend', targetSvg());
-    scr.appendChild(el('p', 'eyebrow mono', 'Réponses reçues par MakerLab'));
+    scr.appendChild(el('p', 'eyebrow mono', 'Réponses reçues par ' + (organizer?.name || 'MakerLab')));
     scr.appendChild(el('h1', 'h-xl', 'Merci' + (A.prenom ? ' ' + A.prenom : '') + '.'));
     scr.appendChild(el('p', 'intro-lead', 'Tes réponses ont été enregistrées pour ' + window.TRAINING_INVITATION.company + '. Ton formateur peut maintenant préparer une formation adaptée à ton équipe.'));
     scr.appendChild(el('p','note','Référence : ' + state.receipt + ' · ' + new Date(state.submittedAt).toLocaleString('fr-FR')));

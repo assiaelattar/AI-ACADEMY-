@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The AI-Augmented Company</title>
+<meta name="claude:search" content="Présentation interactive en page web qui défile chapitre par chapitre, pour un atelier de trois heures sur l’entreprise augmentée par l’IA : audit des outils, carte des capacités, trois studios par rôle. Chaque section illustre un concept avec des animations, des schémas et des widgets, et des boutons affichent les prompts à copier et le script du formateur. Style sombre et crème avec un vert signal, comme une keynote ou une roadmap interactive.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="aim" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="27" stroke="currentColor" stroke-width="3.4" stroke-dasharray="137.4 22 200" stroke-linecap="round"/><circle cx="32" cy="32" r="16.5" stroke="currentColor" stroke-width="3.4" stroke-dasharray="85.4 14.4 200" stroke-linecap="round"/><circle cx="32" cy="32" r="7" fill="#4CFF00"/><path d="M34.6 29.4 L59 5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><path d="M52.5 5 H59 V11.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+
+<header class="top">
+  <a class="brand" href="#top"><svg width="30" height="30"><use href="#aim"/></svg><b>AIM</b><span>Performance</span><i>× Makerlab Academy</i></a>
+  <p class="where"><b id="where">Ouverture</b><span class="ag"><i class="dot"></i>AIM agent › <span id="agentTxt">prêt</span><i class="cur"></i></span></p>
+  <div class="tb">
+    <div class="mode" role="group" aria-label="Mode"><button data-m="pres" title="Mode présentation : pour projeter à la salle, sans script">Présentation</button><button data-m="form" title="Mode formateur : avec le script">Formateur</button></div>
+    <button class="tbtn clk" id="bClock" title="Chrono de séance sur 180 min. Clic : démarrer ou pause. Double-clic : remettre à zéro."><span id="clk">0:00</span><em id="clkD"></em></button>
+    <button class="tbtn" id="bScript" title="Script du formateur"><span>Script</span><kbd>S</kbd></button>
+    <button class="tbtn" id="bFull" title="Plein écran"><span class="lb">Plein écran</span><kbd>F</kbd></button>
+  </div>
+  <i class="prog" id="prog"></i>
+</header>
+<nav class="rail" id="rail" aria-label="Chapitres"></nav>
+<div class="nav"><button id="up" aria-label="Section précédente">↑</button><button id="down" aria-label="Section suivante">↓</button></div>
+
+<main id="deck">
+
+<!-- SCREEN 01 -->
+<section class="scr hero" id="top" data-t="0" data-label="Ouverture · 00:00" data-agent="session 01 › 180 minutes › audit d’abord, outils ensuite">
+  <div class="txt">
+    <p class="lock rv"><svg width="44" height="44"><use href="#aim"/></svg>AIM Performance × Makerlab Academy · Session 01</p>
+    <h1 class="rv" style="--d:1" lang="en">The AI&#8209;Augmented Company</h1>
+    <p class="sub rv" style="--d:2" lang="en">Small team. Extended capabilities. Bigger ambitions.</p>
+    <p class="lead rv" style="--d:3">Ne vous contentez pas d’utiliser l’IA pour mieux faire votre travail. Utilisez-la pour faire ce que votre entreprise ne pouvait pas faire avant.</p>
+    <div class="acts rv" style="--d:4"><button class="bt p" data-go="roadmap">Commencer <span class="ic">↓</span></button><button class="bt" data-notes="top"><span class="ic">≡</span> Script</button></div>
+    <div class="legend rv" style="--d:5">
+      <div><b lang="en">HUMAN</b><span>Améliorer le travail de chaque professionnel</span></div>
+      <div><b lang="en">TECHNOLOGY</b><span>Comprendre, améliorer et connecter vos outils</span></div>
+      <div><b lang="en">BUSINESS</b><span>Mobiliser des expertises complémentaires</span></div>
+    </div>
+  </div>
+  <div class="ill" id="hero2d" role="img" aria-label="Cible AIM Performance"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#aim"/></svg></div>
+</section>
+
+<!-- ROADMAP -->
+<section class="scr lt road" id="roadmap" data-t="0" data-label="Déroulé · 180 min" data-agent="déroulé chargé › 8 blocs, 1 pause, heure de fin ferme">
+  <div class="txt">
+    <p class="tag">Session 01 · 180 minutes</p>
+    <h2 class="rv">Trois heures. D’abord l’audit, ensuite la construction.</h2>
+    <p class="flow rv" style="--d:1" lang="en"><span>Show</span><span>Explain</span><span>Build together</span><span>Personalize</span><span>Share</span></p>
+    <div class="route">
+      <div class="leg rv" style="--d:2"><p class="chip">00:00 – 01:15 · Comprendre et auditer</p>
+        <ol class="stops">
+          <li><a href="#ch-01"><span class="n">01</span><span class="t"><b lang="en">The Augmented Company</b><span>Une ambition partagée et des capacités manquantes</span></span><span class="m">00:00 · 10 min</span></a></li>
+          <li><a href="#ch-02"><span class="n">02</span><span class="t"><b lang="en">Technology Discovery</b><span>Trois inventaires et une carte partagée</span></span><span class="m">00:10 · 30 min</span></a></li>
+          <li><a href="#ch-03"><span class="n">03</span><span class="t"><b lang="en">AI Ecosystem</b><span>Modèle, interface, outils, agent</span></span><span class="m">00:40 · 20 min</span></a></li>
+          <li><a href="#ch-04"><span class="n">04</span><span class="t"><b lang="en">Keep · Optimize · Connect · Upgrade · Build</b><span>Deux ou trois opportunités prioritaires</span></span><span class="m">01:00 · 15 min</span></a></li>
+        </ol></div>
+      <div class="leg rv" style="--d:3"><p class="chip">01:15 – 03:00 · Construire et partager</p>
+        <ol class="stops">
+          <li class="pz"><a href="#pause"><span class="n">☕</span><span class="t"><b>Pause</b></span><span class="m">01:15 · 10 min</span></a></li>
+          <li><a href="#ch-05"><span class="n">05</span><span class="t"><b lang="en">Give AI Superpowers</b><span>Un outil ou une méthode testés</span></span><span class="m">01:25 · 25 min</span></a></li>
+          <li><a href="#ch-06"><span class="n">06</span><span class="t"><b lang="en">Build Your AI Department</b><span>Un livrable par participant</span></span><span class="m">01:50 · 35 min</span></a></li>
+          <li><a href="#ch-07"><span class="n">07</span><span class="t"><b lang="en">From Idea to Product</b><span>Un brief partagé ou un écran testé</span></span><span class="m">02:25 · 25 min</span></a></li>
+          <li><a href="#ch-08"><span class="n">08</span><span class="t"><b lang="en">Show Your Work &amp; Next Steps</b><span>Priorités et exercice individuel</span></span><span class="m">02:50 · 10 min</span></a></li>
+        </ol></div>
+    </div>
+    <p class="mut rv" style="--d:4;margin-top:18px;font-size:15px">Les séances suivantes seront choisies à partir de l’audit et des résultats du jour, pas d’un catalogue d’outils.</p>
+  </div>
+</section>
+
+<!-- BLOC 1 -->
+<section class="scr one div" id="ch-01" data-t="0" data-label="Bloc 01 · The Augmented Company" data-agent="bloc 01 › tableau blanc + discussion">
+  <div><p class="num rv">01</p><h2 class="rv" style="--d:1" lang="en">The Augmented Company</h2><p class="meta rv" style="--d:2">00:00 – 00:10 · Tableau blanc + discussion · Sortie : une ambition partagée</p></div>
+</section>
+
+<section class="scr" id="s02" data-t="3" data-label="Screen 02 · 00:03" data-agent="en attente de vos idées… je les note au tableau">
+  <div class="txt"><p class="tag">Screen 02<span class="tm"> · 00:03</span></p>
+    <h2 class="rv" lang="en">What could we do tomorrow?</h2>
+    <p class="sub rv" style="--d:1">Qu’aimeriez-vous réaliser que votre entreprise ne peut pas facilement réaliser aujourd’hui ?</p>
+    <div class="board rv" style="--d:2"><form id="noteForm"><input id="noteIn" placeholder="Une idée, une capacité qui manque…" aria-label="Nouvelle idée"><button class="bt p" type="submit">Noter</button></form></div>
+    <div class="board" id="notes"></div>
+    <div class="acts"><button class="bt" data-notes="s02"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill" style="flex-direction:column;align-items:stretch"><div class="hub2 lay" id="lay0">
+    <div class="col l"><div class="pill rv"><i></i>Fatimzahra MB</div><div class="pill rv" style="--d:1"><i></i>Mehdi</div><div class="pill rv" style="--d:2"><i></i>Fatima Zahra Dakkouni</div></div>
+    <div class="brain rv" style="--d:3">+ capacités<br>augmentées</div>
+    <div class="col r"><div class="pill rv" style="--d:4"><i></i>Design</div><div class="pill rv" style="--d:5"><i></i>Développement</div><div class="pill rv" style="--d:6"><i></i>Contenu &amp; communauté</div><div class="pill rv" style="--d:7"><i></i>Analyse</div></div>
+    <div class="gate rv" style="--d:8"><i>◎</i>Nouveaux résultats</div>
+  </div><p class="mut fine">Des hypothèses à vérifier, pas un état des effectifs. Le jugement professionnel reste humain.</p></div>
+</section>
+
+<!-- BLOC 2 -->
+<section class="scr one div" id="ch-02" data-t="10" data-label="Bloc 02 · Technology Discovery" data-agent="bloc 02 › ordinateurs des participants + tableau">
+  <div><p class="num rv">02</p><h2 class="rv" style="--d:1" lang="en">Technology Discovery</h2><p class="meta rv" style="--d:2">00:10 – 00:40 · Ordinateurs des participants + tableau · Sortie : trois inventaires et une carte partagée</p></div>
+</section>
+
+<section class="scr lt" id="s03" data-t="10" data-label="Screen 03 · 00:10" data-agent="audit › on comprend avant de proposer">
+  <div class="txt"><p class="tag">Screen 03<span class="tm"> · 00:10</span></p>
+    <h2 class="rv" lang="en">Technology Discovery</h2>
+    <p class="sub rv" style="--d:1">Montrez-nous votre environnement de travail.</p>
+    <p class="body rv" style="--d:2">On comprend d’abord comment vous travaillez réellement, avant de choisir des solutions. Cliquez un lien de la chaîne pour marquer un maillon manquant.</p>
+    <div class="acts rv" style="--d:3"><button class="bt p" data-prompt="d1"><span class="ic">&gt;_</span> D1 · Audit rapide</button><button class="bt" data-notes="s03"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill"><div class="chain" id="chain"></div></div>
+</section>
+
+<section class="scr lt one wide" id="s04" data-t="12" data-label="Screen 04 · 00:12" data-agent="inventaire › « inconnu » est une réponse valable">
+  <div class="txt"><p class="tag">Screen 04<span class="tm"> · 00:12</span></p>
+    <div class="hrow"><h2 class="rv" lang="en">Your actual ecosystem</h2>
+      <p class="kw rv" style="--d:1" lang="en"><span>Tools</span><span>Plans</span><span>Data</span><span>Workflows</span><span>Friction</span><span>Access</span></p></div>
+    <p class="body rv" style="--d:1">Une ligne par outil réellement utilisé. Rien n’est prérempli : on ne suppose ni qu’un outil existe, ni qu’il manque. Aucun mot de passe, aucune donnée confidentielle à l’écran.</p>
+    <div class="sheetw rv" style="--d:2"><div class="tw"><table class="inv" id="inv"></table></div>
+      <div class="acts"><button class="bt p" id="invAdd"><span class="ic">+</span> Ajouter une ligne</button><button class="bt" id="invCsv"><span class="ic">⧉</span> Copier en CSV</button><button class="bt" id="invClr">Vider</button><button class="bt" data-prompt="d1"><span class="ic">&gt;_</span> D1</button><button class="bt" data-notes="s04"><span class="ic">≡</span> Script</button><span class="loc">Enregistré seulement dans ce navigateur</span></div></div>
+  </div>
+</section>
+
+<section class="scr" id="s05" data-t="30" data-label="Screen 05 · 00:30" data-agent="carte des capacités › tout commence à « inconnue »">
+  <div class="txt"><p class="tag">Screen 05<span class="tm"> · 00:30</span></p>
+    <h2 class="rv" lang="en">Capability Gaps</h2>
+    <p class="sub rv" style="--d:1">Maîtrisée, limitée, externalisée, indisponible… ou encore inconnue ?</p>
+    <p class="body rv" style="--d:2">Cliquez une capacité pour changer son état. Tout commence à « inconnue » : sans preuve, on ne conclut rien.</p>
+    <div class="capleg rv" style="--d:3" id="capLeg"></div>
+    <div class="acts rv" style="--d:4"><button class="bt" id="capCsv"><span class="ic">⧉</span> Copier en CSV</button><button class="bt" id="capClr">Remettre à inconnue</button><button class="bt" data-notes="s05"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill"><div class="caps" id="caps"></div></div>
+</section>
+
+<!-- BLOC 3 -->
+<section class="scr one div" id="ch-03" data-t="40" data-label="Bloc 03 · AI Ecosystem" data-agent="bloc 03 › tableau + écran live">
+  <div><p class="num rv">03</p><h2 class="rv" style="--d:1" lang="en">AI Ecosystem</h2><p class="meta rv" style="--d:2">00:40 – 01:00 · Tableau + écran live · Sortie : distinguer modèle, interface, outils et agent</p></div>
+</section>
+
+<section class="scr lt" id="s06" data-t="40" data-label="Screen 06 · 00:40" data-agent="architecture › modèle, interface, contexte, outils, validation">
+  <div class="txt"><p class="tag">Screen 06<span class="tm"> · 00:40</span></p>
+    <h2 class="rv" lang="en">AI is more than chat</h2>
+    <p class="sub rv" style="--d:1" lang="en">Model → Interface → Context + Tools → Output</p>
+    <p class="body rv" style="--d:2">Un modèle n’est pas une application. Une même application peut offrir plusieurs capacités.</p>
+    <div class="acts rv" style="--d:3"><button class="bt" data-notes="s06"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill" style="flex-direction:column;align-items:stretch">
+    <div class="tog" role="group" aria-label="Type de système" id="ecoTog"><button class="on" data-e="0">Assistant</button><button data-e="1">Agent</button><button data-e="2">Automatisation</button></div>
+    <div class="pipe" id="ecoPipe"><i class="track"></i><i class="tok"></i>
+      <div class="stg rv"><span class="n">01</span><b lang="en">Model</b><span>Le moteur qui comprend et génère</span></div>
+      <div class="stg rv" style="--d:1"><span class="n">02</span><b lang="en">Interface</b><span>L’application où l’on travaille</span></div>
+      <div class="stg rv" style="--d:2"><span class="n">03</span><b lang="en">Context + Tools</b><span>Vos documents et vos outils autorisés</span></div>
+      <div class="stg rv" style="--d:3"><span class="n">04</span><b lang="en">Output</b><span>Le livrable produit</span></div>
+      <div class="stg h rv" style="--d:4"><span class="n">05</span><b lang="en">Validation</b><span>Le contrôle reste humain</span></div>
+    </div>
+    <p class="ecap" id="ecoCap"></p>
+  </div>
+</section>
+
+<section class="scr" id="s07" data-t="46" data-label="Screen 07 · 00:46" data-agent="progression pédagogique › pas un classement des personnes">
+  <div class="txt"><p class="tag">Screen 07<span class="tm"> · 00:46</span></p><h2 class="rv" lang="en">From user to builder</h2><p class="sub rv" style="--d:1">Une progression pédagogique, pas un classement des personnes.</p><div class="acts rv" style="--d:2"><button class="bt p" id="climb"><span class="ic">↗</span> Niveau suivant</button><button class="bt" data-notes="s07"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill"><div class="stairs" id="stairs">
+    <div class="st" style="height:34%"><i class="me"></i><span class="n">1</span><b lang="en">User</b><span>Je pose des questions.</span></div>
+    <div class="st" style="height:50%"><i class="me"></i><span class="n">2</span><b lang="en">Assistant</b><span>Je travaille avec un assistant qui connaît mon contexte.</span></div>
+    <div class="st" style="height:66%"><i class="me"></i><span class="n">3</span><b lang="en">Agent operator</b><span>Je délègue des missions encadrées.</span></div>
+    <div class="st" style="height:82%"><i class="me"></i><span class="n">4</span><b lang="en">Builder</b><span>Je construis des solutions.</span></div>
+    <div class="st" style="height:98%"><i class="me"></i><span class="n">5</span><b lang="en">Business architect</b><span>Je repense les capacités de l’entreprise.</span></div>
+  </div></div>
+</section>
+
+<section class="scr ink2" id="s08" data-t="52" data-label="Screen 08 · 00:52" data-agent="test A/B › même modèle, contexte différent">
+  <div class="txt"><p class="tag">Screen 08<span class="tm"> · 00:52</span></p><h2 class="rv" lang="en">Context changes results</h2>
+    <p class="formula rv" style="--d:1" lang="en"><span>Instructions</span>+<span>Context</span>+<span>Resources</span>+<span>Verification</span></p>
+    <p class="body rv" style="--d:2">Même modèle, deux conversations séparées. Le rôle donne une perspective ; le contexte et la vérification rendent le résultat utilisable.</p>
+    <div class="acts rv" style="--d:3"><button class="bt p" id="abGo"><span class="ic">▶</span> Lancer les deux</button><button class="bt" data-prompt="d2a"><span class="ic">&gt;_</span> Prompt A</button><button class="bt p" data-prompt="d2"><span class="ic">&gt;_</span> D2 · Prompt B</button><button class="bt" data-prompt="brief"><span class="ic">▤</span> Brief fictif</button><button class="bt" data-notes="s08"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill"><div class="ab" id="ab">
+    <div class="win"><div class="hd"><span>Conversation 1</span><span>Prompt A</span></div><div class="pr" lang="en">Create a training offer for a business.</div>
+      <div class="sk"><i style="--i:0;width:92%"></i><i style="--i:1;width:80%"></i><i style="--i:2;width:86%"></i><i style="--i:3;width:60%"></i></div><p class="vd">Offre générique : aucun client, aucun besoin confirmé, rien à vérifier.</p></div>
+    <div class="win good"><div class="hd"><span>Conversation 2</span><span>Prompt B + brief</span></div><div class="pr" lang="en">Act as a B2B consulting and instructional design specialist. Using the provided fictional client brief…</div>
+      <div class="sk"><div class="tb2"><i class="h" style="--i:0"></i><i class="h" style="--i:0"></i><i class="h" style="--i:0"></i><i class="h" style="--i:0"></i><i style="--i:1"></i><i style="--i:1"></i><i style="--i:1"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:2"></i><i style="--i:2"></i><i style="--i:2"></i></div></div><p class="vd"><b>Proposition structurée :</b> besoins confirmés, hypothèses, points à vérifier.</p></div>
+  </div></div>
+</section>
+
+<!-- BLOC 4 -->
+<section class="scr one div" id="ch-04" data-t="60" data-label="Bloc 04 · Technology Decisions" data-agent="bloc 04 › atelier collectif">
+  <div><p class="num rv">04</p><h2 class="rv" style="--d:1" lang="en">Technology Decisions</h2><p class="meta rv" style="--d:2">01:00 – 01:15 · Atelier collectif · Sortie : deux ou trois opportunités prioritaires</p></div>
+</section>
+
+<section class="scr lt one wide" id="s09" data-t="60" data-label="Screen 09 · 01:00" data-agent="décisions › on garde ce qui marche, on améliore ce qui bloque">
+  <div class="txt"><p class="tag">Screen 09<span class="tm"> · 01:00</span></p>
+    <div class="hrow"><h2 class="rv" lang="en">Keep. Optimize. Connect. Upgrade. Build.</h2><p class="sub rv" style="--d:1">Exploiter l’existant avant d’ajouter de nouveaux outils.</p></div>
+    <form class="kform rv" style="--d:2" id="kForm">
+      <input id="kIn" placeholder="Un outil ou un workflow réel" aria-label="Outil ou workflow">
+      <select id="kCol" aria-label="Colonne"></select>
+      <label>Valeur<select data-s="v"><option>1</option><option selected>2</option><option>3</option></select></label>
+      <label>Faisabilité<select data-s="f"><option>1</option><option selected>2</option><option>3</option></select></label>
+      <label title="3 = peu sensible">Confidentialité<select data-s="c"><option>1</option><option selected>2</option><option>3</option></select></label>
+      <label title="3 = facile à apprendre">Effort<select data-s="e"><option>1</option><option selected>2</option><option>3</option></select></label>
+      <button class="bt p" type="submit">Placer</button>
+    </form>
+    <div class="kb rv" style="--d:3" id="kBoard"></div>
+    <div class="acts"><span class="loc">Scores de 1 à 3 : une aide à la discussion, pas un ROI. Confidentialité 3 = peu sensible · Effort 3 = facile.</span><button class="bt" id="kClr">Vider</button><button class="bt" data-notes="s09"><span class="ic">≡</span> Script</button></div>
+  </div>
+</section>
+
+<section class="scr lt one pz" id="pause" data-t="75" data-label="Pause · 01:15" data-agent="pause › je garde le contexte au chaud">
+  <div class="stmt"><p class="tag">Pause<span class="tm"> · 01:15</span></p><div class="timer" data-timer="10" data-names="Pause" style="border:0;padding:0;grid-template-columns:minmax(0,1fr) auto"><span class="big">10:00</span><div class="phs" style="display:none"></div><div style="display:flex;gap:8px"><button class="bt p tgo">Démarrer</button><button class="bt trs" aria-label="Remettre à zéro">↺</button></div></div>
+    <p class="sub rv" style="max-width:46ch">Après la pause : donner des super-pouvoirs à l’IA.</p><div class="acts"><button class="bt" data-notes="pause"><span class="ic">≡</span> Script</button></div></div>
+</section>
+
+<!-- BLOC 5 -->
+<section class="scr one div" id="ch-05" data-t="85" data-label="Bloc 05 · Give AI Superpowers" data-agent="bloc 05 › ordinateur du formateur + tableau">
+  <div><p class="num rv">05</p><h2 class="rv" style="--d:1" lang="en">Give AI Superpowers</h2><p class="meta rv" style="--d:2">01:25 – 01:50 · Ordinateur du formateur + tableau · Sortie : un outil ou une méthode testés</p></div>
+</section>
+
+<section class="scr" id="s11" data-t="85" data-label="Screen 11 · 01:25" data-agent="équipement › connaissances, skills, outils, connecteurs, permissions">
+  <div class="txt"><p class="tag">Screen 11<span class="tm"> · 01:25</span></p><h2 class="rv" lang="en">Give AI Superpowers</h2>
+    <p class="formula rv" style="--d:1" lang="en"><span>Knowledge</span>•<span>Skills</span>•<span>Tools</span>•<span>Connectors</span>•<span>Permissions</span></p>
+    <p class="body rv" style="--d:2">Un collaborateur compétent a besoin de ressources et d’outils. Demander une réponse n’est pas obtenir un résultat utilisable.</p>
+    <p class="body rv" style="--d:3"><b lang="en">MCP</b> · un standard pour connecter des outils et des ressources à une IA. À retenir, pas à installer aujourd’hui.</p>
+    <div class="acts rv" style="--d:4"><button class="bt" data-notes="s11"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill"><div class="hub2 lay" id="lay2">
+    <div class="col l"><div class="pill rv"><i></i>Knowledge</div><div class="pill rv" style="--d:1"><i></i>Skills</div><div class="pill rv" style="--d:2"><i></i>Tools</div><div class="pill rv" style="--d:3"><i></i>Connectors</div></div>
+    <div class="brain rv" style="--d:4">Rôle<br>+ méthode</div>
+    <div class="col r"><div class="pill rv" style="--d:5"><i></i>Résultat</div><div class="pill rv" style="--d:6"><i></i>Source citée</div></div>
+    <div class="gate rv" style="--d:7"><i>✓</i>Permissions + validation humaine</div>
+  </div></div>
+</section>
+
+<section class="scr lt" id="s12" data-t="90" data-label="Screen 12 · 01:30" data-agent="espace connecté › lecture seule, données fictives">
+  <div class="txt"><p class="tag">Screen 12<span class="tm"> · 01:30</span> · Live demo</p><h2 class="rv" lang="en">See it in action</h2><p class="sub rv" style="--d:1">Une capacité. Un outil. Un résultat vérifiable.</p>
+    <div class="rules rv" style="--d:2"><div>Offre envoyée sans réponse depuis 7 jours ou plus : relance à examiner</div><div>Dossier en attente depuis 10 jours ou plus : à revoir</div><div>Client confirmé : planifier la prochaine action</div></div>
+    <p class="body rv" style="--d:3">Connecteur approuvé seulement s’il est réellement disponible. Sinon : le fichier fictif, même méthode.</p>
+    <div class="acts rv" style="--d:4"><button class="bt p" id="rulesGo"><span class="ic">▶</span> Appliquer les règles</button><button class="bt p" data-prompt="d3"><span class="ic">&gt;_</span> D3</button><button class="bt" data-notes="s12"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill" style="flex-direction:column;align-items:stretch"><div class="ptab" id="ptab"></div><p class="mut fine">Données fictives. Aucun message envoyé, aucun dossier modifié.</p></div>
+</section>
+
+<section class="scr ink2" id="s13" data-t="100" data-label="Screen 13 · 01:40" data-agent="skill › une méthode formalisée, testée, réutilisable">
+  <div class="txt"><p class="tag">Screen 13<span class="tm"> · 01:40</span></p><h2 class="rv" lang="en">Build reusable expertise</h2><p class="sub rv" style="--d:1">Ne répétez pas les mêmes instructions. Formalisez votre méthode.</p>
+    <p class="body rv" style="--d:2">Un skill décrit quand s’activer, les entrées, les étapes, le format, les contraintes, deux cas de test et une checklist. Il n’est « installé » que si l’outil le confirme.</p>
+    <div class="acts rv" style="--d:3"><button class="bt p" data-prompt="d4"><span class="ic">&gt;_</span> D4 · Skill</button><button class="bt" data-notes="s13"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill" style="flex-direction:column;align-items:stretch"><p class="skh">SKILL.md · méthode de conseil (fictive)</p><div class="steps">
+    <div class="stp rv"><span class="n">01</span><span><b>Clarifier l’objectif du client</b><span>Ce que le client veut obtenir</span></span></div>
+    <div class="stp rv" style="--d:1"><span class="n">02</span><span><b>Identifier les informations manquantes</b><span>Questions essentielles seulement</span></span></div>
+    <div class="stp rv" style="--d:2"><span class="n">03</span><span><b>Proposer une méthodologie</b><span>Étiquetée comme hypothèse</span></span></div>
+    <div class="stp rv" style="--d:3"><span class="n">04</span><span><b>Produire le livrable demandé</b><span>Au format attendu</span></span></div>
+    <div class="stp rv" style="--d:4"><span class="n">05</span><span><b>Comparer au brief d’origine</b><span>Écarts et contradictions</span></span></div>
+    <div class="stp hum rv" style="--d:5"><span class="n">06</span><span><b>Signaler ce qui demande une approbation</b><span>Décision humaine</span></span><span class="chip">humain</span></div>
+  </div></div>
+</section>
+
+<!-- BLOC 6 -->
+<section class="scr one div" id="ch-06" data-t="110" data-label="Bloc 06 · Build Your AI Department" data-agent="bloc 06 › trois studios en parallèle">
+  <div><p class="num rv">06</p><h2 class="rv" style="--d:1" lang="en">Build Your AI Department</h2><p class="meta rv" style="--d:2">01:50 – 02:25 · Pratique en parallèle · Sortie : un livrable par participant</p></div>
+</section>
+
+<section class="scr" id="s14" data-t="110" data-label="Screen 14 · 01:50" data-agent="mission partagée › 3 studios, 1 offre fictive">
+  <div class="txt"><p class="tag">Screen 14<span class="tm"> · 01:50</span></p><h2 class="rv" lang="en">Three studios. One mission.</h2><p class="sub rv" style="--d:1">Concevoir, commercialiser et préparer une offre d’accompagnement IA.</p>
+    <div class="mis rv" style="--d:2"><b>Mission partagée · fictive</b><p>AIM Performance explore un service pour aider les PME marocaines à adopter l’IA de façon sûre et progressive. Client fictif : Atlas Industries, PME industrielle de 120 salariés. Budget, périmètre et délais : inconnus, on ne les invente pas.</p></div>
+    <div class="acts rv" style="--d:3"><button class="bt p" data-prompt="brief"><span class="ic">▤</span> Brief complet</button><button class="bt" data-go="s15"><span class="ic">↓</span> Les prompts par studio</button><button class="bt" data-notes="s14"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill" style="flex-direction:column"><div class="roles">
+    <div class="role rv"><span class="r">Fatimzahra MB</span><b lang="en">Product &amp; Innovation Studio</b><em lang="en">Product Owner · AI Business Architect</em><span>Produit, recherche, UX, développement.</span></div>
+    <div class="role rv" style="--d:1"><span class="r">Mehdi</span><b lang="en">Marketing &amp; Sales Studio</b><em lang="en">Campaign Owner · AI Business Operator</em><span>Direction créative, design graphique, rédaction, communauté, analyse commerciale.</span></div>
+    <div class="role rv" style="--d:2"><span class="r">Fatima Zahra Dakkouni</span><b lang="en">Learning &amp; Knowledge Studio</b><em lang="en">Learning &amp; Quality Owner</em><span>Ingénierie pédagogique, connaissance, e-learning, contrôle qualité.</span></div></div>
+    <p class="mut fine" style="margin-top:14px">Un responsable humain par studio. Des fonctions assistées par l’IA, pas des agents autonomes. Le formateur : mentor technique et intégrateur.</p></div>
+</section>
+
+<section class="scr lt" id="s15" data-t="115" data-label="Screen 15 · 01:55" data-agent="studios ouverts › une production, pas seulement une conversation">
+  <div class="txt"><p class="tag">Screen 15<span class="tm"> · 01:55</span></p><h2 class="rv" lang="en">Build your first artifact</h2><p class="sub rv" style="--d:1" lang="en">Product concept / Marketing asset / Learning activity</p>
+    <div class="segs rv" style="--d:2" id="stTabs"></div>
+    <div class="stinfo rv" style="--d:3" id="stInfo"></div>
+    <div class="acts"><button class="bt" data-notes="s15"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill" style="flex-direction:column;align-items:stretch">
+    <div class="term"><div class="th"><i></i><i></i><i></i><span id="stFile">prompt.md</span></div><pre id="stPrompt" tabindex="0"></pre><div class="tf"><span>English · l’IA vous répond en français</span><button class="bt" id="stCopy" style="min-height:34px">Copier</button></div></div>
+    <div class="timer" data-timer="5,20,5,5" data-names="Briefing,Création,Contrôle,Relais"><span class="big">35:00</span><div class="phs"></div><div style="display:flex;gap:8px"><button class="bt p tgo">Démarrer</button><button class="bt trs" aria-label="Remettre à zéro">↺</button></div></div>
+  </div>
+</section>
+
+<!-- BLOC 7 -->
+<section class="scr one div" id="ch-07" data-t="145" data-label="Bloc 07 · From Idea to Product" data-agent="bloc 07 › décisions collectives + build local">
+  <div><p class="num rv">07</p><h2 class="rv" style="--d:1" lang="en">From Idea to Product</h2><p class="meta rv" style="--d:2">02:25 – 02:50 · Ordinateur du formateur + décisions collectives · Sortie : un brief partagé ou un écran testé</p></div>
+</section>
+
+<section class="scr ink2" id="s16" data-t="145" data-label="Screen 16 · 02:25" data-agent="consolidation › 3 livrables, 1 écran, données fictives">
+  <div class="txt"><p class="tag">Screen 16<span class="tm"> · 02:25</span></p><h2 class="rv" lang="en">From idea to product</h2><p class="sub rv" style="--d:1" lang="en">Three contributions → One working screen</p>
+    <p class="body rv" style="--d:2">Écran à construire :</p>
+    <div class="tog rv" style="--d:2" id="bTog"><button class="on" data-b="0">Questionnaire de maturité</button><button data-b="1">Landing page + aperçu</button></div>
+    <p class="body" style="margin-top:4px">Ce que la salle voit :</p>
+    <div class="tog" id="sTog"><button class="on" data-s="0">En direct</button><button data-s="1">Démo préparée</button><button data-s="2">Brief consolidé</button></div>
+    <div class="acts rv" style="--d:3"><button class="bt p" data-prompt="d5"><span class="ic">&gt;_</span> D5 · Build</button><button class="bt" data-notes="s16"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill"><div class="hub2 lay" id="lay3">
+    <div class="col l"><div class="pill rv"><i></i>product-concept.md</div><div class="pill rv" style="--d:1"><i></i>campaign-concept.md</div><div class="pill rv" style="--d:2"><i></i>learning-activity.md</div></div>
+    <div class="brain rv" style="--d:3">Build<br>local</div>
+    <div class="col r"><div class="pill rv" style="--d:4"><i></i><span id="bOut">Questionnaire fictif, score transparent</span></div><div class="pill rv" style="--d:5"><i></i><span id="sOut">Construit en direct</span></div></div>
+    <div class="gate rv" style="--d:6"><i>⌂</i>Local · fictif · pas de déploiement</div>
+  </div></div>
+</section>
+
+<!-- BLOC 8 -->
+<section class="scr one div" id="ch-08" data-t="170" data-label="Bloc 08 · Show Your Work" data-agent="bloc 08 › restitution courte + prochaines étapes">
+  <div><p class="num rv">08</p><h2 class="rv" style="--d:1" lang="en">Show Your Work &amp; Next Steps</h2><p class="meta rv" style="--d:2">02:50 – 03:00 · Tableau + restitution courte · Sortie : priorités et exercice individuel</p></div>
+</section>
+
+<section class="scr lt" id="s17" data-t="170" data-label="Screen 17 · 02:50" data-agent="restitution › 2 minutes par participant">
+  <div class="txt"><p class="tag">Screen 17<span class="tm"> · 02:50</span></p><h2 class="rv" lang="en">Show your work</h2><p class="sub rv" style="--d:1">Ce que j’ai créé • Comment • Ce que j’ai vérifié</p>
+    <div class="timer rv" style="--d:2" data-timer="2,2,2" data-names="Fatimzahra,Mehdi,Fatima Zahra"><span class="big">6:00</span><div class="phs"></div><div style="display:flex;gap:8px"><button class="bt p tgo">Démarrer</button><button class="bt trs" aria-label="Remettre à zéro">↺</button></div></div>
+    <div class="acts"><button class="bt" data-notes="s17"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill"><div class="show" id="show"></div></div>
+</section>
+
+<section class="scr" id="s18" data-t="176" data-label="Screen 18 · 02:56" data-agent="prochaine capacité › choisie à partir des constats du jour">
+  <div class="txt"><p class="tag">Screen 18<span class="tm"> · 02:56</span></p><h2 class="rv" lang="en">Your next AI capability</h2>
+    <p class="formula rv" style="--d:1"><span>Audit</span>→<span>Priorités</span>→<span>Expérimentation</span>→<span>Validation</span></p>
+    <p class="body rv" style="--d:2">Cochez ce que l’atelier a montré. Les modules possibles s’allument : des options, pas un programme figé.</p>
+    <div class="acts rv" style="--d:3"><button class="bt p" data-prompt="d6"><span class="ic">&gt;_</span> D6 · Prochaine séance</button><button class="bt" data-notes="s18"><span class="ic">≡</span> Script</button></div></div>
+  <div class="ill"><div class="nx" id="nx"></div></div>
+</section>
+
+</main>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drw" id="drw" aria-label="Prompt" aria-hidden="true">
+  <div class="th"><i></i><i></i><i></i><span>prompt.md · prêt à copier</span><button class="x" id="drwX" aria-label="Fermer">✕</button></div>
+  <h3 id="drwT"></h3><p class="meta" id="drwM"></p>
+  <pre id="drwP"></pre>
+  <div class="ft"><button class="bt p" id="drwCopy"><span class="ic">⧉</span> Copier le prompt</button><button class="bt" id="drwAll">Tout afficher</button></div>
+</aside>
+<aside class="sheet" id="sheet" aria-label="Script du formateur" aria-hidden="true">
+  <div class="sh"><b id="shT">Script</b><span>visible par vous seulement si vous ne projetez pas cet écran</span><button class="x" id="shX" aria-label="Fermer">✕</button></div>
+  <div class="sb" id="shB"></div>
+</aside>
+<div class="wsm" id="wsm" role="dialog" aria-modal="true" aria-labelledby="wsT" aria-hidden="true">
+  <div class="wsp">
+    <div class="wsh"><span class="chip" id="wsC">Atelier</span><div class="wst"><span class="big" id="wsClock">5:00</span><button class="bt p" id="wsGo">Démarrer</button><button class="bt" id="wsRs" aria-label="Remettre à zéro">↺</button></div><button class="x" id="wsX" aria-label="Fermer">✕</button></div>
+    <div class="wsb">
+      <div class="wsl"><h3 id="wsT"></h3><p class="goal" id="wsG"></p><ol class="wss" id="wsS"></ol></div>
+      <div class="wsr" id="wsR"></div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/workshops.js"></script>
+
+<script src="js/app.js"></script>
+</body>
+</html>

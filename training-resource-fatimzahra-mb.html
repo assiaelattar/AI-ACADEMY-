@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cahier de travail · Fatimzahra MB</title>
+<meta name="claude:search" content="Cahier de travail personnel d’un participant à l’atelier The AI-Augmented Company : exercices à remplir, inventaire des outils, décisions, skill, livrable de studio, et prompts générés à copier dans son propre outil d’IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* VOICE  a personal workbook: calm, practical, "fill it, copy it, use it"
+   IDEA   the workshop's exercises only, each turning your answers into a ready prompt
+   COLOUR paper #F2F0E9 page, ink #0A0B0A text and prompt boxes, signal green #4CFF00 only on copy actions and progress
+   TYPE   Inter Tight text, Instrument Serif italic for the French voice, JetBrains Mono for prompts and labels
+   LAYOUT one centered column of numbered exercise cards; sticky top bar with name and progress */
+:root{--ink:#0A0B0A;--ink2:#141614;--paper:#F2F0E9;--paper2:#E7E4DA;--sig:#4CFF00;--sigd:#1C6B00;--mutp:#565A53;--line:rgba(10,11,10,.14);--sans:'Inter Tight',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--serif:'Instrument Serif',Georgia,serif;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--sigd);outline-offset:2px;border-radius:6px}
+h1,h2,h3,p{margin:0}
+.top{position:sticky;top:0;z-index:10;background:var(--ink);color:var(--paper);display:flex;align-items:center;gap:14px;padding:0 max(3vw,16px);height:56px}
+.top svg{flex:none}
+.top b{font-weight:700;letter-spacing:-.03em}
+.top .who{font-family:var(--mono);font-size:12px;color:#A9ADA5;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .pg{font-family:var(--mono);font-size:12px;color:var(--sig);white-space:nowrap}
+.bar{position:sticky;top:56px;z-index:10;height:3px;background:var(--paper2)}.bar i{display:block;height:100%;width:0;background:var(--sig);transition:width .3s}
+.wrap{max-width:920px;margin:0 auto;padding:40px max(3vw,16px) 120px}
+.hd .tag{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--sigd)}
+.hd h1{font-size:clamp(36px,5.5vw,64px);line-height:1;letter-spacing:-.045em;font-weight:600;margin-top:14px}
+.hd .sub{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.2vw,28px);color:var(--mutp);margin-top:12px}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:26px}
+.how div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+.how b{display:block;font-family:var(--mono);font-size:11px;color:var(--sigd);letter-spacing:.06em}
+.how span{font-size:14px;color:var(--mutp)}
+.note{margin-top:14px;font-size:13px;color:var(--mutp)}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
+.toc a{font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:5px 11px;background:#fff}
+.toc a.done{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,30px);margin-top:22px;scroll-margin-top:80px}
+.ch{display:flex;gap:16px;align-items:flex-start}
+.ch .n{flex:none;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--sig);display:grid;place-items:center;font-family:var(--mono);font-size:13px}
+.ch h2{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.03em;line-height:1.1;font-weight:600}
+.ch .s{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--mutp);margin-top:4px}
+.ch .t{font-family:var(--mono);font-size:11px;color:var(--mutp);margin-top:6px;letter-spacing:.04em}
+.intro{margin-top:16px;color:var(--mutp);max-width:70ch}
+.flds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.f{display:flex;flex-direction:column;gap:5px}.f.w{grid-column:1/-1}
+.f label{font-size:13px;font-weight:600}
+.f label small{font-weight:400;color:var(--mutp)}
+.f textarea,.f input,.f select{width:100%;border:1px solid var(--line);border-radius:12px;background:var(--paper);padding:10px 12px;font-size:15px;resize:vertical}
+.f textarea:focus,.f input:focus,.f select:focus{outline:2px solid var(--sig);outline-offset:-1px;background:#fff}
+.pr{margin-top:18px;background:var(--ink);border-radius:16px;overflow:hidden;color:#DCE3D6}
+.pr .ph{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid rgba(242,240,233,.14);font-family:var(--mono);font-size:11px;color:#A9ADA5}
+.pr .ph span{flex:1}
+.pr pre{margin:0;padding:14px 16px;font:13px/1.6 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;max-height:340px;overflow:auto;user-select:text}
+.pr pre .x{color:var(--sig)}
+.cp{height:34px;padding:0 14px;border-radius:17px;border:0;background:var(--sig);color:var(--ink);font-size:13px;font-weight:600}
+.cp:hover{box-shadow:0 0 0 4px rgba(76,255,0,.25)}
+.cp.g{background:transparent;border:1px solid rgba(242,240,233,.3);color:var(--paper)}
+.bt{height:40px;padding:0 16px;border-radius:20px;border:1px solid var(--line);background:transparent;font-size:14px;font-weight:500}
+.bt:hover{border-color:var(--ink)}
+.bt.p{background:var(--ink);color:var(--sig);border-color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.tw{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:820px}
+th{text-align:left;font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--mutp);font-weight:500;padding:9px 8px;background:var(--paper2);border-bottom:1px solid var(--line)}
+td{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:0}
+tr:last-child td{border-bottom:0}
+td input,td select{width:100%;height:40px;border:0;background:transparent;padding:0 8px;font-size:14px}
+td input:focus,td select:focus{outline:2px solid var(--sig);outline-offset:-2px;background:#F7FFF2}
+.rm{width:34px;height:40px;border:0;background:none;color:var(--mutp)}
+.caps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:18px}
+.cap{border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;background:var(--paper)}
+.cap b{font-size:14px}
+.cap select{border:0;background:transparent;font-family:var(--mono);font-size:12px;padding:0}
+.cap.set{background:#fff;border-color:var(--ink)}
+.ck{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.ck label{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.ck input{width:18px;height:18px;margin-top:3px;accent-color:var(--sigd)}
+.box{margin-top:16px;border-left:3px solid var(--ink);padding:4px 0 4px 14px;font-size:15px}
+.box b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--sigd);margin-bottom:2px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--sig);color:var(--ink);font-weight:600;font-size:14px;padding:10px 18px;border-radius:20px;opacity:0;transition:.3s;pointer-events:none;z-index:20}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.foot{margin-top:40px;font-size:13px;color:var(--mutp);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+@media(max-width:700px){.how,.flds,.caps,.two{grid-template-columns:minmax(0,1fr)}.top .who{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="aim" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="27" stroke="currentColor" stroke-width="3.4" stroke-dasharray="137.4 22 200" stroke-linecap="round"/><circle cx="32" cy="32" r="16.5" stroke="currentColor" stroke-width="3.4" stroke-dasharray="85.4 14.4 200" stroke-linecap="round"/><circle cx="32" cy="32" r="7" fill="#4CFF00"/><path d="M34.6 29.4 L59 5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><path d="M52.5 5 H59 V11.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<header class="top"><svg width="26" height="26"><use href="#aim"/></svg><b>AIM</b><span class="who" id="who"></span><span class="pg" id="pg"></span></header>
+<div class="bar"><i id="barI"></i></div>
+<main class="wrap">
+  <section class="hd">
+    <p class="tag">The AI-Augmented Company · Cahier de travail</p>
+    <h1 id="hName"></h1>
+    <p class="sub" id="hStudio"></p>
+    <div class="how">
+      <div><b>01 · REMPLIR</b><span>Répondez dans les champs de chaque exercice, au fil de l’atelier.</span></div>
+      <div><b>02 · COPIER</b><span>Le prompt sous l’exercice se complète avec vos réponses.</span></div>
+      <div><b>03 · UTILISER</b><span>Collez-le dans votre outil d’IA. Il vous répondra en français.</span></div>
+    </div>
+    <p class="note">Vos réponses restent uniquement dans ce navigateur. N’y mettez ni mot de passe, ni donnée client réelle, ni information confidentielle : tout l’atelier se fait sur une mission fictive.</p>
+    <nav class="toc" id="toc" aria-label="Exercices"></nav>
+  </section>
+  <div id="cards"></div>
+  <div class="foot"><button class="bt p" id="all">Copier tout mon cahier</button><button class="bt" id="wipe">Effacer mes réponses</button><span>AIM Performance × Makerlab Academy</span></div>
+</main>
+<div class="toast" id="toast"></div>
+<script src="script-1.js"></script>
+<script src="script-2.js"></script>
+</body>
+</html>

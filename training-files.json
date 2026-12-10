@@ -12,5 +12,20 @@
   "training-js-start.js": "training/js/start.js",
   "training-og-training-v1.jpg": "training/og-training-v1.jpg",
   "training-js-routing.mjs": "training/js/routing.mjs",
-  "training-admin-dashboard.css": "training/admin/dashboard.css"
+  "training-admin-dashboard.css": "training/admin/dashboard.css",
+  "training-resource-aim-index.html": "training/resources/aim-session-01/index.html",
+  "training-resource-aim-css-style.css": "training/resources/aim-session-01/css/style.css",
+  "training-resource-aim-js-data.js": "training/resources/aim-session-01/js/data.js",
+  "training-resource-aim-js-workshops.js": "training/resources/aim-session-01/js/workshops.js",
+  "training-resource-aim-js-app.js": "training/resources/aim-session-01/js/app.js",
+  "training-admin-resources.mjs": "training/admin/resources.mjs",
+  "training-resource-fatimzahra-mb-script-1.js": "training/resources/aim-session-01/cahiers/fatimzahra-mb/script-1.js",
+  "training-resource-fatimzahra-mb-script-2.js": "training/resources/aim-session-01/cahiers/fatimzahra-mb/script-2.js",
+  "training-resource-fatimzahra-mb.html": "training/resources/aim-session-01/cahiers/fatimzahra-mb/index.html",
+  "training-resource-mehdi-script-1.js": "training/resources/aim-session-01/cahiers/mehdi/script-1.js",
+  "training-resource-mehdi-script-2.js": "training/resources/aim-session-01/cahiers/mehdi/script-2.js",
+  "training-resource-mehdi.html": "training/resources/aim-session-01/cahiers/mehdi/index.html",
+  "training-resource-fatima-zahra-dakkouni-script-1.js": "training/resources/aim-session-01/cahiers/fatima-zahra-dakkouni/script-1.js",
+  "training-resource-fatima-zahra-dakkouni-script-2.js": "training/resources/aim-session-01/cahiers/fatima-zahra-dakkouni/script-2.js",
+  "training-resource-fatima-zahra-dakkouni.html": "training/resources/aim-session-01/cahiers/fatima-zahra-dakkouni/index.html"
 }
