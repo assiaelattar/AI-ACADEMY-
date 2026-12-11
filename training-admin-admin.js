@@ -150,5 +150,31 @@ function renderResources(s){
  const grid=e('div','grid');
  for(const item of items){const card=e('article','card');card.append(e('span','tag',item.kind),e('h3','',item.title),e('p','',item.description));const actions=e('div','actions');
  const link=e('a','resource-open','Ouvrir ↗');link.href=item.path;link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label','Ouvrir '+item.title);actions.append(link,button('Copier le lien',async()=>{await navigator.clipboard.writeText(new URL(item.path,location.origin).href);notice('Lien de la ressource copié.');}));card.append(actions);grid.append(card);}
- section.append(grid,e('p','muted','Les exercices sont enregistrés dans le navigateur de chaque participant. Ils ne sont pas envoyés dans les réponses du cadrage.'));view.append(section);
+ section.append(grid,e('p','muted','Chaque participant peut envoyer son cahier au formateur. Les envois apparaissent ci-dessous, séparément des réponses du cadrage.'));view.append(section);
+ renderWorkbookInbox(section,s);
+}
+
+function renderWorkbookInbox(parent,s){
+ const box=e('section','workbook-inbox');box.setAttribute('aria-label','Cahiers reçus');
+ const bar=e('div','toolbar');bar.append(e('h2','','Cahiers reçus'));const list=e('div','member-list');let offset=0;
+ async function fetchPage(append=false){
+  const data=await call('workbook.list',{id:s.id,offset:append?offset:0});
+  if(!append){list.replaceChildren();offset=0;}
+  offset+=data.submissions.length;
+  for(const r of data.submissions){const card=e('article','card member-card'),summary=e('div');summary.append(e('h3','',r.participant),e('p','muted',new Date(r.submitted_at).toLocaleString('fr-FR')));card.append(summary,button('Lire les réponses',async()=>{const {submission}=await call('workbook.detail',{session_id:s.id,id:r.id});showWorkbook(submission);}));list.append(card);}
+  if(!offset)list.append(e('p','empty','Aucun cahier envoyé pour le moment. Les participants doivent cliquer sur « Envoyer au formateur » dans leur cahier.'));
+  more.hidden=!data.has_more;
+ }
+ const more=button('Voir les envois précédents',()=>fetchPage(true));more.hidden=true;
+ bar.append(button('Actualiser les cahiers',()=>fetchPage()));
+ box.append(bar,e('p','muted','Chaque envoi conserve une version datée. Le nom correspond au lien du cahier utilisé, sans connexion du participant.'),list,more);parent.append(box);
+ fetchPage().catch(err=>{list.replaceChildren(e('p','error',err.message+' Cliquez sur Actualiser les cahiers pour réessayer.'));});
+}
+function workbookText(r){return ['Cahier de travail — '+r.participant,'Reçu le '+new Date(r.submitted_at).toLocaleString('fr-FR'),'',...r.sections.flatMap(s=>['## '+s.title,...s.fields.map(f=>f.label+' : '+(f.value||'—')),''])].join('\n');}
+function showWorkbook(r){
+ modal('Cahier de '+r.participant,box=>{
+  box.append(e('p','muted','Reçu le '+new Date(r.submitted_at).toLocaleString('fr-FR')));
+  box.append(button('Télécharger les réponses (.md)',()=>{const a=e('a');a.href=URL.createObjectURL(new Blob([workbookText(r)],{type:'text/markdown;charset=utf-8'}));a.download='cahier-'+r.workbook+'-'+r.submitted_at.slice(0,10)+'.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}));
+  for(const s of r.sections){const part=e('section','workbook-answers');part.append(e('h3','',s.title));if(!s.fields.length)part.append(e('p','muted','Pas de réponse.'));for(const f of s.fields){part.append(e('strong','',f.label),e('p','workbook-value',f.value||'—'));}box.append(part);}
+ },null);
 }

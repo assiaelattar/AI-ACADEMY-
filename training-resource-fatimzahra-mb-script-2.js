@@ -219,7 +219,51 @@ $('#all').onclick = () => {
 };
 let wipeArm = 0;
 $('#wipe').onclick = (e) => {
-  if (Date.now() - wipeArm > 3000) { wipeArm = Date.now(); e.currentTarget.textContent = 'Cliquez encore pour confirmer'; setTimeout(() => { e.target.textContent = 'Effacer mes réponses'; }, 3000); return; }
+  if (Date.now() - wipeArm > 3000) { wipeArm = Date.now(); e.currentTarget.textContent = 'Cliquez encore pour confirmer'; setTimeout(() => { e.target.textContent = 'Effacer mon brouillon local'; }, 3000); return; }
   V = {}; store.set(V); location.reload();
 };
+
+// Runs inside the original workbook scope: uses its current fields, including drafts.
+const sentKey=KEY+'-delivery';
+let delivery;try{delivery=JSON.parse(localStorage.getItem(sentKey))||{};}catch{delivery={};}
+const persistDelivery=()=>{try{localStorage.setItem(sentKey,JSON.stringify(delivery));}catch{}};
+const snapshot=()=>EX.map(x=>{
+ const fields=(x.f||[]).map(([k,label])=>({label,value:v(k)}));
+ if(x.w==='inv')invRows().filter(r=>r.t||r.w).forEach((r,i)=>fields.push({label:'Outil '+(i+1),value:INVC.map(([k,l])=>l+' : '+(r[k]||'—')).join('\n')}));
+ if(x.w==='caps')CAPS.forEach((c,i)=>{if(+(V['cap'+i]||0))fields.push({label:c,value:CST[+V['cap'+i]]});});
+ if(x.w==='kb')kbRows().filter(r=>r.n).forEach((r,i)=>fields.push({label:'Décision '+(i+1),value:r.n+' → '+KCOL[+(r.c||0)]+' (Valeur '+(r.v||2)+', Faisabilité '+(r.f||2)+', Confidentialité '+(r.s||2)+', Effort '+(r.e||2)+')'}));
+ if(x.w==='studio'&&P.checks.some((_,i)=>V['ck'+i]))P.checks.forEach((c,i)=>fields.push({label:c,value:V['ck'+i]?'Validé':'Non coché'}));
+ return {id:x.id,title:x.s,fields};
+});
+const submitBar=el('section','send-panel');
+submitBar.setAttribute('aria-label','Envoyer au formateur');
+const sendButton=el('button','bt p','Envoyer au formateur');sendButton.id='send-workbook';sendButton.type='button';
+const sendStatus=el('p','send-status');sendStatus.setAttribute('role','status');sendStatus.setAttribute('aria-live','polite');
+submitBar.append(el('strong','','Partager mes réponses avec MakerLab Academy'),el('p','','Votre brouillon reste sur cet appareil. Cliquez pour envoyer la version actuelle à votre formateur. Vous pourrez envoyer une nouvelle version après modification.'),sendButton,sendStatus);
+$('#toc').before(submitBar);
+let sending=false;
+const updateDeliveryStatus=()=>{
+ if(sending)return;
+ const current=JSON.stringify(snapshot());
+ if(delivery.sentAt)sendStatus.textContent=current===delivery.sentBody?'Reçu par votre formateur le '+new Date(delivery.sentAt).toLocaleString('fr-FR')+'.':'Modifications non envoyées. Dernier envoi le '+new Date(delivery.sentAt).toLocaleString('fr-FR')+'.';
+ else sendStatus.textContent='Pas encore envoyé au formateur.';
+};
+sendButton.onclick=async()=>{
+ if(sending)return;
+ const sections=snapshot(),body=JSON.stringify(sections);
+ if(!sections.some(s=>s.fields.some(f=>f.value.trim()))){sendStatus.textContent='Complétez au moins une réponse avant l’envoi.';return;}
+ if(body===delivery.sentBody){updateDeliveryStatus();return;}
+ if(body.length>48000){sendStatus.textContent='Le cahier est trop volumineux. Réduisez les textes avant l’envoi.';return;}
+ if(delivery.pendingBody!==body){delivery.pendingBody=body;delivery.pendingId=crypto.randomUUID();persistDelivery();}
+ sending=true;sendButton.disabled=true;sendStatus.textContent='Envoi en cours…';
+ try{
+  const r=await fetch('https://xynvbugjswyorcbapxqo.supabase.co/functions/v1/training-api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'workbook.submit',workbook:P.slug,submission_id:delivery.pendingId,sections}),signal:AbortSignal.timeout(25000)});
+  const receipt=await r.json();if(!r.ok)throw Error(receipt.error||'Envoi impossible.');
+  delivery.sentBody=body;delivery.sentAt=receipt.submitted_at;delivery.receipt=receipt.receipt;delete delivery.pendingBody;delete delivery.pendingId;persistDelivery();sending=false;updateDeliveryStatus();
+ }catch(err){sendStatus.textContent=(err.name==='TimeoutError'?'Le délai est dépassé.':err.message)+' Votre brouillon est conservé. Réessayez pour confirmer l’envoi.';}
+ finally{sending=false;sendButton.disabled=false;}
+};
+document.addEventListener('input',updateDeliveryStatus);document.addEventListener('change',updateDeliveryStatus);
+updateDeliveryStatus();
+
 }
